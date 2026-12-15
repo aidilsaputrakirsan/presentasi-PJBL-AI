@@ -119,3 +119,9 @@
 /* Penanda tempat rekaman/demo langsung */
 .demo { border: 1.5px dashed var(--garis-kuat); border-radius: var(--sudut); background: var(--permukaan); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: var(--samar); font-family: 'JetBrains Mono', monospace; font-size: 15px; gap: 8px; padding: 24px; }
 .demo b { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--teks); font-size: 20px; }
+
+/* daftar langkah di samping video demo (slide 9, 10) */
+.langkah-demo ol { list-style: none; padding: 0; margin: 10px 0 0; counter-reset: l; }
+.langkah-demo li { counter-increment: l; font-size: 15px; line-height: 1.38; padding: 9px 0 9px 28px; position: relative; border-top: 1px solid var(--garis); margin: 0; }
+.langkah-demo li::before { content: counter(l, decimal-leading-zero); position: absolute; left: 0; top: 11px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--aksen); }
+.langkah-demo .catatan-demo { font-size: 14px; line-height: 1.4; margin-top: 14px; }

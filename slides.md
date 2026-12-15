@@ -251,19 +251,19 @@ Tingkat berikutnya dari anak tangga 02: unggah dokumen sendiri (buku, modul) ke 
 bagian: Sesi 1 · Anak tangga 03
 ---
 
-# Dari satu paragraf, <span class="biru">jadi media yang bisa dipakai siswa</span>
+# Satu paragraf, <span class="biru">jadi media untuk siswa</span>
 
-<div class="grid gap-10" style="grid-template-columns: 1.35fr 1fr; margin-top:26px; align-items:start">
-<Tangkapan video="/demo-canvas.mp4" src="/demo-canvas.jpg" label="Rekaman cadangan — Gemini Canvas membuat simulasi gerak parabola" :tinggi="400" pas="contain" />
-<div>
+<div class="grid" style="grid-template-columns: 880px 1fr; gap:24px; margin-top:18px; align-items:start">
+<Tangkapan video="/demo-canvas.mp4" src="/demo-canvas.jpg" label="Rekaman Gemini Canvas: dari perintah ke simulasi gerak parabola" :tinggi="442" />
+<div class="langkah-demo">
 <p class="label-kolom">yang terjadi</p>
-
-- Guru menulis permintaan dalam **bahasa biasa**
-- AI membuat halaman interaktif: tombol, geseran, grafik
-- Guru mencoba, lalu minta perbaikan: **“angkanya terlalu kecil di HP”**
-- Hasilnya dibagikan lewat **tautan**, dibuka siswa di HP
-
-<p class="redup" style="font-size:17px;margin-top:18px">Alat serupa: Claude Artifacts, ChatGPT Canvas. Tidak perlu bisa menulis kode.</p>
+<ol>
+<li>Guru menulis permintaan dalam <b>bahasa biasa</b></li>
+<li>AI membuat halaman interaktif: tombol, geseran, grafik</li>
+<li>Guru mencoba, lalu minta perbaikan: <b>“angkanya terlalu kecil di HP”</b></li>
+<li>Hasilnya dibagikan lewat <b>tautan</b>, dibuka siswa di HP</li>
+</ol>
+<p class="redup catatan-demo">Alat serupa: Claude Artifacts, ChatGPT Canvas. Tidak perlu bisa menulis kode.</p>
 </div>
 </div>
 
@@ -277,23 +277,18 @@ Ini anak tangga yang kita praktikkan siang nanti.
 bagian: Sesi 1 · Anak tangga 04
 ---
 
-# Agen AI bekerja beberapa langkah sendiri: <span class="biru">menulis, menjalankan, memperbaiki</span>
+# Agen AI: <span class="biru">menulis, menjalankan, memperbaiki</span>
 
-<div class="grid gap-10" style="grid-template-columns: 1.35fr 1fr; margin-top:26px; align-items:start">
-<div class="demo" style="height:400px">
-<Benda3D nama="setting" :ukuran="130" gerak="putar" />
-<b>Demo langsung · Claude Code / Antigravity / Codex</b>
-<span>“Buat aplikasi kuis kelas dengan papan skor …”</span>
-<span>cadangan: rekaman → public/demo-agen.mp4</span>
-</div>
-<div>
+<div class="grid" style="grid-template-columns: 714px 1fr; gap:28px; margin-top:18px; align-items:start">
+<Tangkapan video="/demo-agen.mp4" src="/demo-agen.jpg" label="Rekaman agen AI: dari satu perintah ke aplikasi kuis kelas" :tinggi="442" />
+<div class="langkah-demo">
 <p class="label-kolom">bedanya dengan anak tangga 03</p>
-
-- Bisa membuat **aplikasi utuh** dengan banyak berkas
-- Mencoba menjalankan hasilnya, **membaca error-nya sendiri**, lalu memperbaiki
-- Butuh **instalasi** di komputer dan umumnya **berlangganan**
-
-<p class="redup" style="font-size:17px;margin-top:18px">Cocok untuk guru Informatika, atau proyek siswa yang membuat aplikasi.</p>
+<ol>
+<li>Membuat <b>rencana</b> dulu, lalu menulis <b>aplikasi utuh</b> dengan banyak berkas</li>
+<li>Menjalankan hasilnya, <b>membaca error-nya sendiri</b>, lalu memperbaiki</li>
+<li>Butuh <b>instalasi</b> di komputer dan umumnya <b>berlangganan</b></li>
+</ol>
+<p class="redup catatan-demo">Alat: Claude Code, Antigravity, Codex. Cocok untuk guru Informatika, atau proyek siswa yang membuat aplikasi.</p>
 </div>
 </div>
 

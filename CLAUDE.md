@@ -77,8 +77,8 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
 | GuruPintar 170 permintaan / 315.382 token | panel admin, 11 Nov 2026 | dari SIMFONI; agregat |
 
 ## Belum selesai (TODO)
-- Rekaman cadangan demo: `public/demo-canvas.mp4` (Gemini Canvas, parabola) dan `public/demo-agen.mp4` (agen). Slide 9–10
-  masih bingkai `.demo` putus-putus; ganti dengan `<Tangkapan>` bila rekaman ada. Prompt demo di `LEMBAR-PRAKTIK.md`.
+- Slide 9: `public/demo-canvas.mp4` SUDAH ADA (rekaman asli Gemini Canvas, 29 dtk, 1280×578) + poster `demo-canvas.jpg`.
+  Prompt perekamannya di `PROMPT-REKAMAN.md`. Slide 10: `public/demo-agen.mp4` terpasang (Antigravity, 117 dtk) tetapi baru sampai agen mulai bekerja; hasil aplikasi belum terekam.
 - Lembar praktik dijadikan halaman/tautan + QR untuk peserta (slide 23 menyebut "lembar praktik").
 - Verifikasi regulasi kurikulum (slide 21) & status gratis/berbayar alat AI.
 - Konfirmasi: jumlah peserta & kelompok, ketersediaan Wi-Fi/laptop, apakah guru punya akun belajar.id.
