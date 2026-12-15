@@ -14,17 +14,17 @@ const aktif = computed(() => (k.value >= 5 ? 0 : k.value))
 
 const anak = [
   { no: '01', nama: 'Bertanya', alat: 'ChatGPT · Gemini · Copilot',
-    contoh: '“Buatkan 10 soal pilihan ganda tentang hukum Newton.”',
-    ket: 'Cepat, tapi hasilnya generik. AI tidak tahu siapa siswa di kelas Bapak/Ibu.' },
+    contoh: '“Buatkan 10 soal hukum Newton.”',
+    ket: 'Cepat, tapi generik.' },
   { no: '02', nama: 'Memberi konteks', alat: 'NotebookLM · Gems · Projects',
-    contoh: '“Dari buku bab 3 yang saya unggah, buat soal untuk kelas XI. Separuh kelas masih kesulitan membaca grafik.”',
-    ket: 'Jawaban berpijak pada dokumen Bapak/Ibu sendiri. Lebih tepat, risiko mengarang turun.' },
+    contoh: '“Dari bab 3 yang saya unggah, buat soal untuk kelas XI.”',
+    ket: 'Berpijak pada dokumen sendiri. Lebih tepat.' },
   { no: '03', nama: 'Membuat', alat: 'Gemini Canvas · Claude Artifacts · ChatGPT Canvas',
-    contoh: '“Buatkan simulasi gerak parabola: siswa menggeser sudut dan kecepatan, lintasannya tergambar.”',
-    ket: 'Hasilnya bukan teks, tapi media yang langsung bisa dibuka siswa di HP. Ini yang kita praktikkan siang nanti.' },
+    contoh: '“Buatkan simulasi gerak parabola.”',
+    ket: 'Hasilnya media, langsung dibuka siswa di HP.' },
   { no: '04', nama: 'Mendelegasikan', alat: 'Claude Code · Antigravity · Codex',
-    contoh: '“Buat aplikasi kuis kelas dengan papan skor, coba jalankan sendiri, perbaiki kalau ada error.”',
-    ket: 'AI mengerjakan banyak langkah sendiri di komputer. Paling kuat, tapi perlu instalasi dan umumnya berlangganan.' },
+    contoh: '“Buat aplikasi kuis, jalankan, perbaiki sendiri.”',
+    ket: 'Paling kuat, tapi perlu instalasi & berlangganan.' },
 ]
 
 const W = 1120, dasar = 168, naik = 34, lebar = 258, x0 = 40

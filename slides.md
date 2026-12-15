@@ -60,28 +60,28 @@ bagian: Peta hari ini
 <div class="baris" style="grid-template-columns:110px 260px 1fr;border-top:none" v-click>
 <span class="label-kolom">08.30</span>
 <span class="nama">Sesi 1 · AI</span>
-<span class="ket">Apa yang sebenarnya dikerjakan AI, dan sampai mana guru bisa memakainya.</span>
+<span class="ket">Cara kerja AI dan batasnya</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
 <span class="label-kolom">10.45</span>
 <span class="nama">Sesi 3 · PjBL</span>
-<span class="ket">Kenapa pembelajaran berbasis proyek makin penting saat jawaban bisa dibuat AI.</span>
+<span class="ket">Kenapa proyek makin penting</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
 <span class="label-kolom">11.30</span>
 <span class="nama">Praktik</span>
-<span class="ket">Merancang satu proyek dan membuat satu media interaktif bersama AI.</span>
+<span class="ket">Satu rancangan, satu media</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
 <span class="label-kolom">13.15</span>
 <span class="nama">Presentasi</span>
-<span class="ket">Setiap kelompok memamerkan hasilnya dan saling memberi umpan balik.</span>
+<span class="ket">Pamer hasil, saling memberi masukan</span>
 </div>
 </div>
 
 <div v-click class="flex items-center gap-5" style="margin-top:22px">
 <Benda3D nama="target" gerak="berayun" :ukuran="64" />
-<p style="margin:0;font-size:24px;font-weight:700">Kalau AI bisa menjawab hampir semua soal, <span class="biru">apa yang sebenarnya perlu kita ajarkan dan nilai?</span></p>
+<p style="margin:0;font-size:24px;font-weight:700">Kalau AI bisa menjawab semua soal, <span class="biru">apa yang kita nilai?</span></p>
 </div>
 
 <!--
@@ -99,15 +99,15 @@ bagian: Pembuka
 <div>
 <div class="baris" style="grid-template-columns:140px 1fr;border-top:none" v-click>
 <span class="label-kolom">kampus</span>
-<span><span class="nama">Dosen Sistem Informasi ITK</span><br><span class="ket">sejak 2020 · Kepala Lab Inovasi Digital FSTI</span></span>
+<span><span class="nama">Dosen Sistem Informasi ITK</span><br><span class="ket">Kepala Lab Inovasi Digital FSTI</span></span>
 </div>
 <div class="baris" style="grid-template-columns:140px 1fr" v-click>
 <span class="label-kolom">industri</span>
-<span><span class="nama"><img src="/myst-mark.svg" alt="" class="logo-sebaris"> Founder Myst Tech</span><br><span class="ket">membangun GuruPintar, asisten AI untuk guru</span></span>
+<span><span class="nama"><img src="/myst-mark.svg" alt="" class="logo-sebaris"> Founder Myst Tech</span><br><span class="ket">pembuat GuruPintar, asisten AI guru</span></span>
 </div>
 <div class="baris" style="grid-template-columns:140px 1fr" v-click>
 <span class="label-kolom">sehari-hari</span>
-<span><span class="nama">Memakai AI untuk mengajar dan membuat aplikasi</span><br><span class="ket">termasuk agen AI yang menulis kode, yang akan saya demokan hari ini</span></span>
+<span><span class="nama">Mengajar dan membuat aplikasi dengan AI</span></span>
 </div>
 </div>
 </div>
@@ -124,7 +124,7 @@ class: malam
 bagian: Sesi 1 · Pengenalan AI
 ---
 
-<Benda3D nama="chat-text" gerak="melayang" :ukuran="200" class="absolute" style="right:120px;top:300px" />
+<RobotAI pose="halo" :ukuran="300" class="absolute" style="right:70px;top:250px" />
 
 <div style="max-width:1000px">
 <p class="label-kolom">angkat tangan</p>
@@ -177,14 +177,14 @@ bagian: Sesi 1 · Otak AI
 <div>
 <p class="redup" style="font-size:16px;margin-bottom:14px">Tes SimpleQA, pertanyaan fakta singkat:</p>
 <TahuTidakTahu />
-<p style="font-size:17px;margin-top:6px">Kalau yang dihitung hanya jawaban benar, model pertama terlihat lebih pintar. <b>Salahnya hampir tiga kali lipat.</b></p>
+<p style="font-size:17px;margin-top:6px">Benarnya mirip, <b>salahnya hampir tiga kali lipat.</b></p>
 </div>
 <div style="padding-top:34px">
 <p class="label-kolom">artinya untuk guru</p>
 
-- Ujian tanpa pengurangan nilai mendorong siswa **menebak**. Pelatihan AI juga begitu.
-- Model yang lebih baru mulai **berani bilang “tidak tahu”**, tapi belum selalu.
-- Pakai AI untuk hal yang **bisa Bapak/Ibu periksa sendiri**.
+- Tanpa pengurangan nilai, **menebak** selalu untung
+- Model baru mulai bilang **“tidak tahu”**
+- Pakai AI untuk yang **bisa diperiksa sendiri**
 
 </div>
 </div>
@@ -223,7 +223,7 @@ bagian: Sesi 1 · Anak tangga 02
 <div>
 <p class="label-kolom">yang biasa kita ketik</p>
 <p class="prompt" style="margin-top:10px">Buatkan soal tentang ekosistem.</p>
-<p class="redup" style="font-size:18px;margin-top:16px">AI tidak tahu kelas berapa, berapa soal, tingkat kesulitan, apalagi kondisi siswa. Ia mengisi kekosongan itu dengan <b>tebakan rata-rata</b>.</p>
+<p class="redup" style="font-size:18px;margin-top:16px">Tanpa konteks, AI mengisi dengan <b>tebakan rata-rata</b>.</p>
 </div>
 <div>
 <p class="label-kolom">yang memberi konteks</p>
@@ -258,12 +258,12 @@ bagian: Sesi 1 · Anak tangga 03
 <div class="langkah-demo">
 <p class="label-kolom">yang terjadi</p>
 <ol>
-<li>Guru menulis permintaan dalam <b>bahasa biasa</b></li>
-<li>AI membuat halaman interaktif: tombol, geseran, grafik</li>
-<li>Guru mencoba, lalu minta perbaikan: <b>“angkanya terlalu kecil di HP”</b></li>
-<li>Hasilnya dibagikan lewat <b>tautan</b>, dibuka siswa di HP</li>
+<li>Tulis permintaan dalam <b>bahasa biasa</b></li>
+<li>AI membuat <b>halaman interaktif</b></li>
+<li>Coba, lalu <b>minta perbaikan</b></li>
+<li>Bagikan lewat <b>tautan</b></li>
 </ol>
-<p class="redup catatan-demo">Alat serupa: Claude Artifacts, ChatGPT Canvas. Tidak perlu bisa menulis kode.</p>
+<p class="redup catatan-demo">Juga: Claude Artifacts, ChatGPT Canvas. Tanpa menulis kode.</p>
 </div>
 </div>
 
@@ -284,11 +284,11 @@ bagian: Sesi 1 · Anak tangga 04
 <div class="langkah-demo">
 <p class="label-kolom">bedanya dengan anak tangga 03</p>
 <ol>
-<li>Membuat <b>rencana</b> dulu, lalu menulis <b>aplikasi utuh</b> dengan banyak berkas</li>
-<li>Menjalankan hasilnya, <b>membaca error-nya sendiri</b>, lalu memperbaiki</li>
-<li>Butuh <b>instalasi</b> di komputer dan umumnya <b>berlangganan</b></li>
+<li>Membuat <b>rencana</b>, lalu <b>aplikasi utuh</b></li>
+<li>Menjalankan dan <b>memperbaiki sendiri</b></li>
+<li>Perlu <b>instalasi</b> dan umumnya <b>berbayar</b></li>
 </ol>
-<p class="redup catatan-demo">Alat: Claude Code, Antigravity, Codex. Cocok untuk guru Informatika, atau proyek siswa yang membuat aplikasi.</p>
+<p class="redup catatan-demo">Claude Code, Antigravity, Codex. Cocok untuk Informatika.</p>
 </div>
 </div>
 
@@ -307,26 +307,24 @@ bagian: Sesi 1 · Batas
 <div>
 <p class="label-kolom merah">jangan dimasukkan</p>
 
-- Nama siswa bersama nilai atau catatan perilaku
-- NIK, NISN, alamat, nomor HP orang tua
-- Foto wajah siswa
-- Catatan BK dan kondisi keluarga
+- Nama + nilai atau catatan perilaku
+- NIK, NISN, alamat, nomor HP
+- Foto wajah, catatan BK
 
 </div>
 <div>
 <p class="label-kolom">gantinya</p>
 
-- Pakai **“Siswa A, Siswa B”** atau nomor absen
-- Kirim **ringkasan**: “8 dari 32 siswa belum tuntas di KD ini”
-- Untuk menilai karya, **hapus nama** dari berkas
-- Pakai akun sekolah bila ada, bukan akun pribadi
+- **“Siswa A”** atau nomor absen
+- **Ringkasan**: “8 dari 32 belum tuntas”
+- **Hapus nama** dari berkas karya
 
 </div>
 </div>
 
 <Benda3D nama="lock" gerak="berayun" :ukuran="130" class="absolute" style="right:90px;bottom:70px" />
 
-<p class="sumber">Rujukan: UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi; data anak termasuk data pribadi yang bersifat spesifik.</p>
+<p class="sumber">Rujukan: UU No. 27/2022 tentang Pelindungan Data Pribadi (data anak = data spesifik).</p>
 
 <!--
 Pertanyaan pancingan: "Siapa yang pernah menempel daftar nilai lengkap dengan nama ke ChatGPT?"
@@ -343,10 +341,9 @@ bagian: Sesi 1 · Contoh di sekolah
 <Tangkapan src="/gurupintar-admin.jpg" video="/gurupintar-admin.mp4" label="Panel admin GuruPintar — tab Prompt AI" :tinggi="380" :zoom="1.38" />
 <div>
 
-- Setiap fitur AI punya **perintah tertulis** yang bisa dibaca dan diubah
-- Untuk menilai, AI diatur **kaku dan konsisten**. Untuk membuat draf pesan, lebih luwes
-- Setiap pemakaian AI **tercatat** per akun guru
-- Nilai akhir **tetap di tangan guru**: hasil AI ditinjau dan bisa diedit
+- Setiap fitur punya **perintah tertulis**
+- Setiap pemakaian **tercatat**
+- Nilai akhir **tetap di tangan guru**
 
 <div class="grid" style="grid-template-columns:1fr 1fr;gap:24px;margin-top:22px">
 <div class="angka-baris"><p class="sorot-kecil">170</p><p class="redup">permintaan AI tercatat</p></div>
@@ -370,12 +367,12 @@ bagian: Sesi 1 · Penutup
 ---
 
 <div class="flex items-center gap-10" style="max-width:1080px">
-<Benda3D nama="clock" gerak="putar" :ukuran="170" />
+<RobotAI pose="pikir" :ukuran="250" />
 <div>
 
 # Kalau jawaban bisa dibuat AI dalam sepuluh detik, <span class="biru">apa yang sebenarnya kita nilai?</span>
 
-<p class="redup" style="font-size:22px;margin-top:26px;max-width:860px">Kita jawab di Sesi 3. Sebelumnya, Sesi 2 membahas bagaimana anak belajar, termasuk apa yang terjadi kalau proses berpikirnya diserahkan ke mesin.</p>
+<p class="redup" style="font-size:22px;margin-top:26px;max-width:860px">Kita jawab di Sesi 3. Sebelumnya, Sesi 2: bagaimana anak belajar.</p>
 </div>
 </div>
 
@@ -411,10 +408,10 @@ bagian: Sesi 3 · Yang bergeser
 # Tugas yang mudah disalin dari AI <span class="biru">perlu diubah bentuknya</span>
 
 <div class="dua-arah">
-<div v-click><span class="dulu">Esai dikerjakan di rumah, dinilai hasil akhirnya</span><span class="panah-teks" /><span class="kini">Esai ditulis bertahap, ada draf dan umpan balik di kelas</span></div>
-<div v-click><span class="dulu">Soal yang jawabannya ada di buku atau internet</span><span class="panah-teks" /><span class="kini">Pertanyaan tentang lingkungan sekolah dan kota sendiri</span></div>
-<div v-click><span class="dulu">Laporan akhir dikumpulkan ke guru</span><span class="panah-teks" /><span class="kini">Karya dipamerkan dan dipertanggungjawabkan di depan orang lain</span></div>
-<div v-click><span class="dulu">AI dilarang, tapi tetap dipakai diam-diam</span><span class="panah-teks" /><span class="kini">Aturan AI ditulis per tahap, pemakaiannya diceritakan siswa</span></div>
+<div v-click><span class="dulu">Esai di rumah, dinilai hasil akhir</span><span class="panah-teks" /><span class="kini">Esai bertahap, draf dan umpan balik di kelas</span></div>
+<div v-click><span class="dulu">Jawaban ada di buku atau internet</span><span class="panah-teks" /><span class="kini">Pertanyaan tentang sekolah dan kota sendiri</span></div>
+<div v-click><span class="dulu">Laporan dikumpulkan ke guru</span><span class="panah-teks" /><span class="kini">Karya dipamerkan ke orang lain</span></div>
+<div v-click><span class="dulu">AI dilarang, dipakai diam-diam</span><span class="panah-teks" /><span class="kini">Aturan AI per tahap, ditulis terbuka</span></div>
 </div>
 
 <!--
@@ -485,23 +482,23 @@ bagian: Sesi 3 · Contoh proyek
 <div style="margin-top:28px">
 <div class="baris" style="grid-template-columns:200px 1fr 330px;border-top:none" v-click>
 <span class="label-kolom">fisika · biologi</span>
-<span class="nama">Seberapa panas halaman sekolah kita di siang hari, dan bagaimana menurunkannya?</span>
-<span class="ket">ukur suhu sendiri → simulasi peneduh yang dibuat dengan AI</span>
+<span class="nama">Seberapa panas halaman sekolah kita, dan bagaimana mendinginkannya?</span>
+<span class="ket">ukur suhu → simulasi peneduh</span>
 </div>
 <div class="baris" style="grid-template-columns:200px 1fr 330px" v-click>
 <span class="label-kolom">ekonomi · matematika</span>
-<span class="nama">Berapa sebenarnya uang jajan satu kelas dalam sebulan, dan ke mana perginya?</span>
-<span class="ket">survei kelas → kalkulator anggaran interaktif</span>
+<span class="nama">Ke mana perginya uang jajan satu kelas sebulan?</span>
+<span class="ket">survei → kalkulator anggaran</span>
 </div>
 <div class="baris" style="grid-template-columns:200px 1fr 330px" v-click>
 <span class="label-kolom">bahasa</span>
-<span class="nama">Bagaimana mengenalkan kuliner Balikpapan ke pendatang baru di Kaltim?</span>
-<span class="ket">wawancara penjual → buku saku digital dwibahasa</span>
+<span class="nama">Bagaimana mengenalkan kuliner Balikpapan ke pendatang?</span>
+<span class="ket">wawancara → buku saku digital</span>
 </div>
 <div class="baris" style="grid-template-columns:200px 1fr 330px" v-click>
 <span class="label-kolom">sejarah · agama · ppkn</span>
-<span class="nama">Cerita apa dari orang tua di sekitar kita yang belum pernah tercatat?</span>
-<span class="ket">wawancara → arsip cerita dan peta digital</span>
+<span class="nama">Cerita orang tua sekitar kita apa yang belum tercatat?</span>
+<span class="ket">wawancara → peta cerita digital</span>
 </div>
 </div>
 
@@ -519,16 +516,16 @@ bagian: Sesi 3 · Penilaian
 
 <div style="margin-top:30px">
 <div class="baris" style="grid-template-columns:64px 300px 1fr;border-top:none" v-click>
-<span class="no">01</span><span class="nama">Catatan mingguan</span><span class="ket">Apa yang dikerjakan, apa yang macet, apa rencana minggu depan. Pendek saja.</span>
+<span class="no">01</span><span class="nama">Catatan mingguan</span><span class="ket">Dikerjakan, macet, rencana</span>
 </div>
 <div class="baris" style="grid-template-columns:64px 300px 1fr" v-click>
-<span class="no">02</span><span class="nama">Versi karya</span><span class="ket">Draf 1, 2, 3, lalu final. Perubahannya menunjukkan proses belajar.</span>
+<span class="no">02</span><span class="nama">Versi karya</span><span class="ket">Draf 1, 2, 3, final</span>
 </div>
 <div class="baris" style="grid-template-columns:64px 300px 1fr" v-click>
-<span class="no">03</span><span class="nama">Lembar jejak AI</span><span class="ket">Perintah penting yang dipakai, apa jawaban AI, dan apa yang diubah siswa dari jawaban itu.</span>
+<span class="no">03</span><span class="nama">Lembar jejak AI</span><span class="ket">Perintah, jawaban AI, yang diubah siswa</span>
 </div>
 <div class="baris" style="grid-template-columns:64px 300px 1fr" v-click>
-<span class="no">04</span><span class="nama">Presentasi &amp; tanya jawab</span><span class="ket">Siswa yang benar-benar mengerjakan bisa menjelaskan “kenapa begini”.</span>
+<span class="no">04</span><span class="nama">Presentasi &amp; tanya jawab</span><span class="ket">Bisa menjelaskan “kenapa begini”</span>
 </div>
 </div>
 
@@ -547,21 +544,20 @@ bagian: Sesi 3 · Kurikulum
 <div v-click>
 <p class="label-kolom">pembelajaran mendalam</p>
 <p style="font-size:22px;font-weight:700;margin-top:8px;line-height:1.3">Berkesadaran, bermakna, menggembirakan</p>
-<p class="redup" style="font-size:18px;margin-top:8px">Proyek yang autentik membuat belajar bermakna, bukan sekadar hafalan.</p>
+
 </div>
 <div v-click>
 <p class="label-kolom">kokurikuler</p>
 <p style="font-size:22px;font-weight:700;margin-top:8px;line-height:1.3">Kegiatan lintas mapel berbasis proyek</p>
-<p class="redup" style="font-size:18px;margin-top:8px">Rancangan siang ini bisa menjadi bahan kegiatan kokurikuler.</p>
 </div>
 <div v-click>
 <p class="label-kolom">koding &amp; kecerdasan artifisial</p>
 <p style="font-size:22px;font-weight:700;margin-top:8px;line-height:1.3">Mata pelajaran pilihan baru</p>
-<p class="redup" style="font-size:18px;margin-top:8px">Siswa diajak memahami dan memakai AI secara bertanggung jawab, bukan sekadar memakainya.</p>
+
 </div>
 </div>
 
-<p class="sumber">Rujukan: Permendikdasmen No. 13 Tahun 2025 (perubahan Permendikbudristek No. 12 Tahun 2024 tentang Kurikulum) — cek ulang sebelum acara.</p>
+<p class="sumber">Rujukan: Permendikdasmen No. 13/2025 tentang Kurikulum — cek ulang sebelum acara.</p>
 
 <!--
 Jangan terlalu lama di sini — cukup untuk menunjukkan bahwa PjBL bukan "tambahan", tapi selaras kebijakan.
@@ -575,13 +571,13 @@ bagian: Praktik
 ---
 
 <div class="flex items-center gap-10" style="max-width:1080px">
-<Benda3D nama="rocket" gerak="melayang" :ukuran="170" />
+<RobotAI pose="kerja" :ukuran="250" />
 <div>
 <p class="label-kolom">11.30 · praktik</p>
 
 # Satu jam ke depan: <span class="biru">satu rancangan proyek, satu media interaktif</span>
 
-<p class="redup" style="font-size:22px;margin-top:22px">Siapkan laptop atau HP, buka <b>gemini.google.com</b> atau <b>claude.ai</b>, dan masuk dengan akun Google.</p>
+<p class="redup" style="font-size:22px;margin-top:22px">Buka <b>gemini.google.com</b> atau <b>claude.ai</b>.</p>
 </div>
 </div>
 
@@ -601,8 +597,8 @@ bagian: Praktik · Alur
 </div>
 
 <div class="grid gap-12" style="grid-template-columns: 1fr 1fr; margin-top:34px">
-<p style="margin:0;font-size:19px"><span class="label-kolom">dikumpulkan</span><br>Rancangan proyek satu halaman + tautan media interaktif.</p>
-<p style="margin:0;font-size:19px"><span class="label-kolom">templat perintah</span><br>Tidak perlu mengetik ulang dari slide: semuanya ada di lembar praktik.</p>
+<p style="margin:0;font-size:19px"><span class="label-kolom">dikumpulkan</span><br>Rancangan 1 halaman + tautan media</p>
+<p style="margin:0;font-size:19px"><span class="label-kolom">templat perintah</span><br>Ada di lembar praktik</p>
 </div>
 
 <!--
@@ -632,9 +628,9 @@ Jangan buat rancangan dulu. Tunggu saya memilih.</p>
 <div>
 <p class="label-kolom">tips</p>
 
-- Isi bagian **biru** sesuai mapel Bapak/Ibu
-- Kalau usulannya kurang cocok: **“usulkan 5 lagi, lebih dekat ke lingkungan sekolah”**
-- Pilih satu, atau gabungkan dua
+- Isi bagian **biru**
+- Kurang cocok? **“usulkan 5 lagi”**
+- Pilih satu
 
 </div>
 </div>
@@ -665,9 +661,9 @@ Pakai bahasa yang mudah dipahami siswa<br>
 <div>
 <p class="label-kolom">periksa sendiri</p>
 
-- Apakah produknya **bisa dikerjakan** dengan fasilitas sekolah?
-- Apakah rubrik menilai **proses**, bukan hanya hasil?
-- Apakah ada tahap yang **tanpa AI** sama sekali?
+- **Bisa dikerjakan** di sekolah?
+- Rubrik menilai **proses**?
+- Ada tahap **tanpa AI**?
 
 </div>
 </div>
@@ -698,8 +694,7 @@ usulkan perbaikan untuk nomor 1 dan 2.</p>
 <div>
 <p class="label-kolom">kenapa</p>
 
-<p style="font-size:19px;margin-top:8px">Ini elemen <b>kritik &amp; revisi</b> dari tujuh elemen tadi, dipraktikkan guru lebih dulu.</p>
-<p class="redup" style="font-size:18px;margin-top:14px">Cara yang sama bisa dipakai siswa: minta AI jadi juri sebelum karya dipamerkan.</p>
+<p style="font-size:19px;margin-top:8px">Elemen <b>kritik &amp; revisi</b>, dicoba guru dulu.</p>
 <Benda3D nama="zoom" gerak="berayun" :ukuran="110" style="margin-top:18px" />
 
 </div>
@@ -728,10 +723,9 @@ bisa dibuka di HP. Jangan memakai data asli siswa.</p>
 <div>
 <p class="label-kolom">di mana</p>
 
-- **Gemini:** pilih **Canvas** sebelum mengirim
-- **Claude:** hasilnya muncul di panel kanan
-- Coba langsung, lalu **minta perbaikan satu per satu**
-- Bagikan lewat tombol **Share / Publish**
+- **Gemini:** pilih **Canvas**
+- **Claude:** panel kanan
+- Bagikan: **Share / Publish**
 
 </div>
 </div>
@@ -746,7 +740,7 @@ bagian: Praktik · Kalau macet
 
 # Kalau hasilnya belum sesuai, <span class="biru">jelaskan apa yang terlihat</span>
 
-<Benda3D nama="tool" gerak="putar" :ukuran="96" class="absolute" style="right:80px;bottom:64px" />
+<RobotAI pose="macet" :ukuran="190" class="absolute" style="right:50px;bottom:30px" />
 
 <div style="margin-top:30px">
 <div class="baris" style="grid-template-columns:330px 1fr;border-top:none">
@@ -767,7 +761,7 @@ bagian: Praktik · Kalau macet
 </div>
 </div>
 
-<p style="margin-top:26px;font-size:20px;padding-right:120px"><b>Satu perbaikan per pesan.</b> <span class="redup">Kalau semua diminta sekaligus, AI sering merusak bagian yang sudah benar.</span></p>
+<p style="margin-top:26px;font-size:20px;padding-right:200px"><b>Satu perbaikan per pesan.</b></p>
 
 <!--
 Baris terakhir penting: guru adalah pemilik konsep. AI salah konsep → guru yang membetulkan. Ini peran yang tidak tergantikan.
@@ -789,9 +783,9 @@ bagian: Presentasi · 13.15
 </div>
 <div>
 <p class="label-kolom">umpan balik dari kelompok lain</p>
-<div class="baris" style="grid-template-columns:120px 1fr;border-top:none"><span class="nama aksen" style="font-size:21px">Suka</span><span class="ket">Satu hal yang ingin saya tiru.</span></div>
-<div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Tanya</span><span class="ket">Satu hal yang belum jelas.</span></div>
-<div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Usul</span><span class="ket">Satu saran perbaikan.</span></div>
+<div class="baris" style="grid-template-columns:120px 1fr;border-top:none"><span class="nama aksen" style="font-size:21px">Suka</span><span class="ket">Yang ingin ditiru</span></div>
+<div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Tanya</span><span class="ket">Yang belum jelas</span></div>
+<div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Usul</span><span class="ket">Satu saran</span></div>
 <Benda3D nama="megaphone" gerak="putar" :ukuran="120" style="margin-top:20px" />
 </div>
 </div>
@@ -810,14 +804,14 @@ bagian: Penutup
 <div class="grid gap-14" style="grid-template-columns: 1.3fr 1fr; margin-top:34px">
 <div>
 <p class="label-kolom">refleksi sebelum pulang</p>
-<div class="baris" style="grid-template-columns:54px 1fr;border-top:none"><span class="no">01</span><span class="ket" style="color:#10131a;font-size:20px">Anak tangga AI mana yang akan saya coba minggu depan?</span></div>
-<div class="baris" style="grid-template-columns:54px 1fr"><span class="no">02</span><span class="ket" style="color:#10131a;font-size:20px">Tugas mana di kelas saya yang paling mudah disalin dari AI?</span></div>
-<div class="baris" style="grid-template-columns:54px 1fr"><span class="no">03</span><span class="ket" style="color:#10131a;font-size:20px">Kapan proyek yang dirancang hari ini akan saya jalankan?</span></div>
+<div class="baris" style="grid-template-columns:54px 1fr;border-top:none"><span class="no">01</span><span class="ket" style="color:#10131a;font-size:20px">Anak tangga AI mana yang saya coba?</span></div>
+<div class="baris" style="grid-template-columns:54px 1fr"><span class="no">02</span><span class="ket" style="color:#10131a;font-size:20px">Tugas mana yang mudah disalin AI?</span></div>
+<div class="baris" style="grid-template-columns:54px 1fr"><span class="no">03</span><span class="ket" style="color:#10131a;font-size:20px">Kapan proyek ini saya jalankan?</span></div>
 </div>
 <div>
 <p class="label-kolom">kontak</p>
 <p style="margin-top:6px">aidil@lecturer.itk.ac.id</p>
-<Benda3D nama="flag" gerak="berayun" :ukuran="110" style="margin:4px 0 6px" />
+<RobotAI pose="halo" :ukuran="150" cermin style="margin:-6px 0 -4px -20px" />
 <div class="ikuti" style="margin-top:10px">
 <img src="/qr-instagram.svg" alt="QR ke Instagram @aidilsaputrakirsan">
 <div><p><b>Konten edukasi AI</b> <span class="mono aksen">@aidilsaputrakirsan</span></p><p class="redup">Instagram · pindai dengan kamera HP</p></div>
@@ -844,7 +838,7 @@ bagian: Referensi
 - Permendikdasmen No. 13 Tahun 2025 tentang perubahan atas Permendikbudristek No. 12 Tahun 2024 tentang Kurikulum.
 - UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi.
 - Panel admin GuruPintar (Myst Tech), 11 Nov 2026 — data agregat.
-- Objek 3D: 3dicons.co oleh Vijay Verma (CC0).
+- Objek 3D: 3dicons.co oleh Vijay Verma (CC0). Animasi robot: LottieFiles (Lottie Simple License).
 
 </div>
 

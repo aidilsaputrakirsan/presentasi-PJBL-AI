@@ -13,13 +13,13 @@ const k = computed(() => (cetak.value ? 99 : $clicks.value))
 const aktif = computed(() => (k.value >= 8 ? 0 : k.value))
 
 const elemen = [
-  { nama: 'Pertanyaan menantang', isi: 'Proyek berangkat dari masalah atau pertanyaan yang cukup sulit dan bermakna.', ai: 'Pertanyaan yang baik tidak selesai dengan sekali ketik ke AI.' },
-  { nama: 'Penyelidikan berkelanjutan', isi: 'Siswa bertanya, mencari, dan menguji selama beberapa minggu, bukan satu malam.', ai: 'Karena prosesnya panjang, jejak belajarnya terlihat dan bisa dinilai.' },
-  { nama: 'Autentik', isi: 'Konteks, alat, dan dampaknya nyata, dekat dengan kehidupan siswa.', ai: 'Data lingkungan sekolah dan kota Balikpapan tidak ada di dalam AI.' },
-  { nama: 'Suara & pilihan siswa', isi: 'Siswa ikut memutuskan jalan, peran, dan bentuk produknya.', ai: 'Memilih adalah keputusan siswa. AI hanya bisa memberi pilihan.' },
-  { nama: 'Refleksi', isi: 'Siswa dan guru merenungkan apa yang dipelajari, bagaimana, dan kenapa.', ai: 'Bagian yang paling tidak bisa didelegasikan ke AI.', inti: true },
-  { nama: 'Kritik & revisi', isi: 'Karya diberi umpan balik, lalu diperbaiki, berulang.', ai: 'AI bisa menjadi pengkritik pertama. Teman dan guru menjadi pengkritik berikutnya.', inti: true },
-  { nama: 'Produk publik', isi: 'Hasilnya dipamerkan atau dipakai oleh orang di luar kelas.', ai: 'Di depan audiens nyata, siswa harus bisa menjelaskan karyanya sendiri.', inti: true },
+  { nama: 'Pertanyaan menantang', isi: 'Berangkat dari masalah yang sulit dan bermakna.', ai: 'Tidak selesai dengan sekali ketik ke AI.' },
+  { nama: 'Penyelidikan berkelanjutan', isi: 'Bertanya dan menguji selama berminggu-minggu.', ai: 'Jejak belajarnya terlihat dan bisa dinilai.' },
+  { nama: 'Autentik', isi: 'Konteks dan dampaknya nyata.', ai: 'Data sekolah dan kota sendiri tidak ada di AI.' },
+  { nama: 'Suara & pilihan siswa', isi: 'Siswa ikut menentukan jalan dan produknya.', ai: 'AI memberi pilihan, siswa yang memutuskan.' },
+  { nama: 'Refleksi', isi: 'Merenungkan apa dan bagaimana belajar.', ai: 'Paling tidak bisa didelegasikan ke AI.', inti: true },
+  { nama: 'Kritik & revisi', isi: 'Diberi umpan balik, diperbaiki, berulang.', ai: 'AI pengkritik pertama, lalu teman dan guru.', inti: true },
+  { nama: 'Produk publik', isi: 'Dipamerkan ke orang di luar kelas.', ai: 'Siswa harus bisa menjelaskan karyanya.', inti: true },
 ]
 
 const S = 400, C = S / 2, R = 140

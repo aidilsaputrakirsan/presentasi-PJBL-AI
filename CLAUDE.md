@@ -47,6 +47,9 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
   (hitam doff + emas, CC0; URL: `https://3dicons.sgp1.cdn.digitaloceanspaces.com/v1/dynamic/premium/<nama>-dynamic-premium.png`).
   User MENOLAK aset mirip emoji (Noto/Fluent/Lottie emoji sudah dibuang). Gerak: muncul saat slide dibuka, lalu
   `melayang` / `berayun` / `putar`. Maksimal 1 objek per slide isi (sampul boleh beberapa).
+- Maskot: robot putih bergaya 3D dari LottieFiles (Lottie Simple License, dipilih user Des 2026) lewat `<RobotAI pose>`;
+  roda gigi robot-kerja diwarnai ulang ke teal. Robot menggantikan objek 3dicons di slide yang memakainya (tetap 1 objek/slide).
+- Teks slide dibuat SINGKAT (user minta dipersingkat): detail pindah ke catatan pembicara.
 - `.prompt` = templat perintah, digambar seperti kotak ketik chat (label "pesan ke AI" + tombol kirim).
   User menolak gaya kartu ber-border-kiri tebal (dianggap "AI slop"). Di slides.md, baris dipisah `<br>` dan indentasi `&nbsp;`
   (Vue memadatkan spasi; baris kosong memutus blok HTML markdown — jangan pakai `<pre>`).
@@ -63,6 +66,7 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
 | `SkalaAI.vue` | 18 | AI Assessment Scale 1–5 + pemetaan per tahap proyek (`clicks: 6`) |
 | `JadwalPraktik.vue` | 23 | garis waktu hands-on 11.30–12.30 |
 | `Benda3D.vue` | banyak | objek 3D: animasi masuk tiap slide dibuka + gerak terus-menerus; ekspor = diam |
+| `RobotAI.vue` | 4, 13, 22, 28, 30 | maskot robot 3D Lottie (`public/lottie/robot-<pose>.json`: halo/pikir/kerja/macet); main hanya saat slide aktif, ekspor = frame diam |
 | `Tangkapan.vue` | 12 | video/gambar GuruPintar (dari SIMFONI, warna terang) |
 
 ## Data & sumber (jangan mengarang angka baru)

@@ -12,11 +12,11 @@ const k = computed(() => (cetak.value ? 99 : $clicks.value))
 const aktif = computed(() => (k.value >= 6 ? 0 : k.value))
 
 const tingkat = [
-  { nama: 'Tanpa AI', isi: 'Dikerjakan sendiri, biasanya di kelas dan diawasi.', tahap: 'refleksi, presentasi lisan' },
-  { nama: 'AI untuk merencanakan', isi: 'AI boleh dipakai untuk curah gagasan dan menyusun kerangka. Karya akhir dibuat siswa.', tahap: 'mencari ide solusi' },
-  { nama: 'Berkolaborasi', isi: 'AI membantu menyusun dan memperbaiki. Siswa menilai, mengubah, dan menandai bagian dari AI.', tahap: 'riset, draf laporan' },
-  { nama: 'AI penuh', isi: 'AI boleh dipakai di semua bagian. Yang dinilai: arahan siswa dan penilaian kritisnya.', tahap: 'membuat media/prototipe' },
-  { nama: 'Eksplorasi AI', isi: 'AI dipakai secara kreatif untuk membuat hal baru, misalnya alat atau aplikasi buatan sendiri.', tahap: 'proyek informatika' },
+  { nama: 'Tanpa AI', isi: 'Dikerjakan sendiri, diawasi.', tahap: 'refleksi, presentasi lisan' },
+  { nama: 'AI untuk merencanakan', isi: 'Untuk ide dan kerangka saja.', tahap: 'mencari ide solusi' },
+  { nama: 'Berkolaborasi', isi: 'AI membantu, siswa menandai bagiannya.', tahap: 'riset, draf laporan' },
+  { nama: 'AI penuh', isi: 'Boleh di semua bagian; yang dinilai arahannya.', tahap: 'membuat media/prototipe' },
+  { nama: 'Eksplorasi AI', isi: 'Membuat hal baru, misalnya aplikasi sendiri.', tahap: 'proyek informatika' },
 ]
 const warna = ['#10131a', '#0b7a6e', '#1f62d6', '#6b4fd6', '#a86b00']
 </script>
