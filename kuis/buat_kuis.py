@@ -5,28 +5,28 @@ D = os.path.dirname(os.path.abspath(__file__))
 
 # (label, tipe, waktu, teks, opsi, kunci[1-based list], penjelasan, rujukan)
 S = [
-("S1","Multiple Choice",45,"ChatGPT, Gemini, dan Claude menghasilkan jawaban dengan cara…",
+("S2","Multiple Choice",45,"ChatGPT, Gemini, dan Claude menghasilkan jawaban dengan cara…",
  ["Mencari jawaban di internet secara langsung setiap kali ditanya","Menebak kata berikutnya yang paling mungkin berdasarkan pola dari data latih","Mengambil jawaban dari database fakta yang sudah diperiksa manusia","Memahami pertanyaan seperti manusia, lalu menalar jawabannya"],[2],
  "Model bahasa menebak kata berikutnya yang paling mungkin. Karena itu jawabannya bisa terdengar yakin padahal keliru.","slide 5"),
-("S1","Multiple Choice",60,"Siswa mengumpulkan laporan berisi kalimat: \"Menurut penelitian, PjBL menaikkan nilai 23%\" yang ia dapat dari AI, tanpa sumber. Sikap guru yang PALING tepat adalah…",
+("S2","Multiple Choice",60,"Siswa mengumpulkan laporan berisi kalimat: \"Menurut penelitian, PjBL menaikkan nilai 23%\" yang ia dapat dari AI, tanpa sumber. Sikap guru yang PALING tepat adalah…",
  ["Menerima, karena AI dilatih dari banyak sumber yang terpercaya","Melarang siswa memakai AI untuk tugas apa pun","Meminta siswa menunjukkan sumber aslinya, karena AI bisa mengarang angka","Mengganti angkanya dengan angka dari AI lain sebagai pembanding"],[3],
  "AI bisa berhalusinasi: mengarang angka dan sumber yang terdengar meyakinkan. Kebiasaan yang perlu dibangun: \"sumbernya mana?\"","slide 5–6"),
-("S1","Multiple Choice",60,"Dalam tes 100 pertanyaan fakta, AI A menjawab hampir semuanya (24 benar, 75 salah), sedangkan AI B sering bilang \"tidak tahu\" (22 benar, 26 salah). Kesimpulan yang PALING tepat adalah…",
+("S2","Multiple Choice",60,"Dalam tes 100 pertanyaan fakta, AI A menjawab hampir semuanya (24 benar, 75 salah), sedangkan AI B sering bilang \"tidak tahu\" (22 benar, 26 salah). Kesimpulan yang PALING tepat adalah…",
  ["AI A lebih baik karena jawaban benarnya lebih banyak","AI B lebih bisa dipercaya karena jauh lebih jarang salah","Keduanya sama saja karena jawaban benarnya hampir sama","AI B lebih buruk karena terlalu sering tidak menjawab"],[2],
  "Benarnya hampir sama, tetapi AI A salah 75 kali. Menebak membuat AI terlihat pintar, padahal lebih sering salah. (OpenAI, Sep 2025, SimpleQA)","slide 6"),
-("S1","Multiple Choice",60,"Guru mengetik \"Buatkan soal tentang ekosistem\" dan hasilnya terlalu umum. Perbaikan yang PALING berpengaruh adalah…",
+("S2","Multiple Choice",60,"Guru mengetik \"Buatkan soal tentang ekosistem\" dan hasilnya terlalu umum. Perbaikan yang PALING berpengaruh adalah…",
  ["Mengulang perintah yang sama sampai hasilnya berbeda","Menambahkan konteks: kelas, kondisi siswa, jumlah dan bentuk soal, serta batasan","Berpindah ke aplikasi AI lain yang lebih baru","Menulis perintah dalam bahasa Inggris agar lebih dipahami AI"],[2],
  "Hasil AI hanya sebaik konteks yang diberikan: peran, konteks kelas, tugas, format, dan batasan.","slide 8"),
-("S1","Multiple Choice",45,"Guru meminta AI membuatkan simulasi gerak parabola yang bisa langsung dibuka siswa di HP. Ini termasuk anak tangga pemakaian AI yang mana?",
+("S2","Multiple Choice",45,"Guru meminta AI membuatkan simulasi gerak parabola yang bisa langsung dibuka siswa di HP. Ini termasuk anak tangga pemakaian AI yang mana?",
  ["01 Bertanya","02 Memberi konteks","03 Membuat","04 Mendelegasikan"],[3],
  "Anak tangga 03: hasilnya bukan teks, tetapi media interaktif (Gemini Canvas, Claude Artifacts, ChatGPT Canvas).","slide 7, 9"),
-("S1","Multiple Choice",60,"Yang membedakan agen AI (Claude Code, Antigravity, Codex) dari chatbot biasa adalah…",
+("S2","Multiple Choice",60,"Yang membedakan agen AI (Claude Code, Antigravity, Codex) dari chatbot biasa adalah…",
  ["Agen AI selalu gratis dan tidak perlu instalasi","Agen AI bisa membuat rencana, menulis banyak berkas, menjalankan hasilnya, dan memperbaiki error sendiri","Agen AI tidak pernah salah karena memeriksa ke internet","Agen AI hanya bisa dipakai oleh guru Informatika"],[2],
  "Agen bekerja beberapa langkah sendiri. Kekurangannya: perlu instalasi dan umumnya berlangganan.","slide 10"),
-("S1","Checkbox",90,"Pilih SEMUA data yang TIDAK boleh dimasukkan ke layanan AI umum.",
+("S2","Checkbox",90,"Pilih SEMUA data yang TIDAK boleh dimasukkan ke layanan AI umum.",
  ["Daftar nama siswa beserta nilainya","NISN dan nomor HP orang tua","Catatan BK tentang kondisi keluarga siswa","Ringkasan \"8 dari 32 siswa belum tuntas\"","Teks materi dari buku pelajaran"],[1,2,3],
  "Data anak termasuk data pribadi spesifik (UU No. 27/2022). Ringkasan angka tanpa identitas dan materi buku boleh.","slide 11"),
-("S1","Multiple Choice",60,"Sekolah ingin mulai memakai AI secara bertanggung jawab. Langkah awal yang PALING tepat adalah…",
+("S2","Multiple Choice",60,"Sekolah ingin mulai memakai AI secara bertanggung jawab. Langkah awal yang PALING tepat adalah…",
  ["Membeli aplikasi AI khusus untuk seluruh guru","Melarang AI sampai ada aturan dari dinas","Menulis aturan pemakaian AI dan membiasakan mencatat pemakaiannya","Membebaskan guru memakai AI apa saja tanpa aturan"],[3],
  "Cukup aturan tertulis (boleh untuk apa, tidak untuk apa) dan kebiasaan mencatat. Nilai akhir tetap di tangan guru.","slide 12"),
 ("S3","Multiple Choice",60,"Tugas mana yang PALING sulit diselesaikan hanya dengan menyalin jawaban AI?",
@@ -67,8 +67,8 @@ def tulis(nama, judul, catatan, pakai_pembahasan):
     open(os.path.join(D,nama+'.md'),'w').write("\n".join(md))
 
 dasar = ("**Format:** live, 15 soal (13 pilihan ganda, 2 checkbox), dinilai otomatis, ±13 menit. "
-         "Label: [S1] Sesi 1 AI · [S3] Sesi 3 PjBL · [PR] praktik & presentasi. "
+         "Label: [S2] Sesi 2 AI · [S3] Sesi 3 PjBL · [PR] praktik & presentasi. "
          "Soal pra dan pasca SAMA agar peningkatannya bisa dibandingkan (Wayground mengacak urutan soal & opsi).")
-tulis('kuis-pra','Kuis Pra — AI & PjBL di Kelas', dasar+"\n**Kapan:** 08.15–08.30, sebelum Sesi 1. **Impor:** [kuis-pra.xlsx](kuis-pra.xlsx) — kolom pembahasan sengaja KOSONG agar jawaban tidak bocor sebelum materi.", False)
-tulis('kuis-pasca','Kuis Pasca — AI & PjBL di Kelas', dasar+"\n**Kapan:** 13.50, setelah presentasi & refleksi. **Impor:** [kuis-pasca.xlsx](kuis-pasca.xlsx) — dengan pembahasan.\n\nBahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar/terkecil.", True)
+tulis('kuis-pra','Kuis Pra — AI & PjBL di Kelas', dasar+"\n**Kapan:** 09.15–09.30 (akhir Q&A Sesi 1, sebelum Sesi 2). **Impor:** [kuis-pra.xlsx](kuis-pra.xlsx) — kolom pembahasan sengaja KOSONG agar jawaban tidak bocor sebelum materi.", False)
+tulis('kuis-pasca','Kuis Pasca — AI & PjBL di Kelas', dasar+"\n**Kapan:** 11.50–12.00, di akhir presentasi & refleksi. **Impor:** [kuis-pasca.xlsx](kuis-pasca.xlsx) — dengan pembahasan.\n\nBahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar/terkecil.", True)
 print('ok', len(S))

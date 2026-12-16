@@ -1,7 +1,7 @@
 <script setup>
 // Header berjalan yang sama di semua slide (kecuali sampul):
 // kiri = judul materi · tengah = penanda posisi di empat sesi hari ini · kanan = nama bagian + ikon 3D sesi.
-// Sesi dibaca dari awalan frontmatter `bagian` (Sesi 1 / Sesi 3 / Praktik / Presentasi|Penutup).
+// Sesi dibaca dari awalan frontmatter `bagian` (Sesi 2 / Sesi 3 / Praktik / Presentasi|Penutup).
 // Kanan bawah: nomor halaman. HARUS global-top.
 import { computed } from 'vue'
 import { useNav } from '@slidev/client'
@@ -11,7 +11,7 @@ const fm = computed(() => currentSlideRoute.value?.meta?.slide?.frontmatter || {
 const bagian = computed(() => String(fm.value.bagian || ''))
 
 const sesi = [
-  { nama: 'sesi 1 · AI', awalan: ['Sesi 1'], ikon: 'computer' },
+  { nama: 'sesi 2 · AI', awalan: ['Sesi 2'], ikon: 'computer' },
   { nama: 'sesi 3 · PjBL', awalan: ['Sesi 3'], ikon: 'puzzle' },
   { nama: 'praktik', awalan: ['Praktik'], ikon: 'tool' },
   { nama: 'presentasi', awalan: ['Presentasi', 'Penutup'], ikon: 'megaphone' },
@@ -22,7 +22,7 @@ const ikon = computed(() => {
   return bagian.value.startsWith('Referensi') ? 'file-text' : 'notebook'
 })
 const src = (n) => import.meta.env.BASE_URL + '3d/' + n + '.png'
-const tampil = (b) => b.replace(/^(Sesi [13]|Praktik|Presentasi) · /, '')
+const tampil = (b) => b.replace(/^(Sesi [23]|Praktik|Presentasi) · /, '')
 </script>
 
 <template>

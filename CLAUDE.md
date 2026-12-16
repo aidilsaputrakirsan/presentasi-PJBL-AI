@@ -1,17 +1,20 @@
 # AI & PjBL di Kelas — Slide ToT Guru (Slidev)
 
-Presentasi Aidil Saputra Kirsan sebagai narasumber **Sesi 1 (Pengenalan AI), Sesi 3 (Pengenalan PjBL),
+Presentasi Aidil Saputra Kirsan sebagai narasumber **Sesi 2 (Pengenalan AI), Sesi 3 (Pengenalan PjBL),
 Hands-on, dan Presentasi hasil** pada Pelatihan Guru & Tenaga Kependidikan (ToT).
 Jawab dalam Bahasa Indonesia, santai tapi jelas.
 
 - **Acara:** Kamis, 17 Desember 2026 (poster rundown tertulis "Rabu, 16 Des" dan ada salah ketik jam —
   user: acaranya Kamis, jam di poster hanya typo). Tempat: SMA Katolik A. Adisutjipto,
   Jl. MT Haryono No. 32/35, Batu Ampar, Balikpapan Utara. Sambutan GM Witel (Telkom).
-- **Jadwal bagian Aidil (WITA):** Sesi 1 08.30–09.15 · (Sesi 2 Psikologi Anak oleh narasumber lain, 09.15–10.00) ·
-  Q&A sesi 1&2 10.00–10.30 · Sesi 3 10.45–11.30 · Hands-on 11.30–12.30 · Presentasi, feedback, refleksi 13.15–13.50.
+- **Jadwal (WITA, update rundown Day 2):** Sesi 1 Psikologi Anak (narasumber lain) 08.30–09.00 · Q&A 09.00–09.30 ·
+  **Sesi 2 AI 09.30–10.00 (30 mnt)** · **Sesi 3 PjBL 10.00–10.15 (15 mnt)** · Hands-on 10.15–11.15 · Presentasi, feedback, refleksi 11.15–12.00 · Penutup 12.00–12.05.
 - **Peserta:** mayoritas guru SMA, sedikit guru SMP. Sudah cukup terbiasa memakai layanan AI (chatbot).
 - **Keputusan alat:** hands-on peserta memakai alat berbasis browser (Gemini Canvas / Claude Artifacts / ChatGPT Canvas);
   Claude Code / Antigravity / Codex hanya DEMO oleh narasumber (instalasi + umumnya berbayar).
+
+## Versi ramping (jadwal baru)
+Sesi 2 = 30 mnt, Sesi 3 = 15 mnt → slide SimpleQA, demo agen, GuruPintar, "yang bergeser", tujuh elemen, jejak belajar, kurikulum diberi `hide: true` (tidak dihapus). Poin intinya ada di catatan pembicara slide pembuka Sesi 3. Nomor slide di tabel komponen = nomor sebelum disembunyikan.
 
 ## Benang merah
 > AI membuat jawaban jadi murah. Yang tetap mahal adalah proses berpikir dan karya nyata —
@@ -42,7 +45,7 @@ Token `:root` di styles/index.css: latar `#f6f7f9`, teks `#10131a`, redup `#4a51
 Font (dipilih user Des 2026): judul **Instrument Serif** 54px (bagian `.biru` miring/italic), isi **Instrument Sans**, label/angka **DM Mono**.
 Judul = kalimat pernyataan dua warna; `v-mark` maks 1/slide; setiap angka luar wajib `.sumber`.
 Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspor menampilkan daftar ringkas.
-- Header (`global-top.vue`): judul · penanda 4 sesi (dibaca dari awalan `bagian`: Sesi 1 / Sesi 3 / Praktik /
+- Header (`global-top.vue`): judul · penanda 4 sesi (dibaca dari awalan `bagian`: Sesi 2 / Sesi 3 / Praktik /
   Presentasi|Penutup) · nama bagian + ikon 3D sesi (computer / puzzle / tool / megaphone; lainnya notebook / file-text).
 - Ilustrasi hidup: `<Benda3D nama gerak>` = objek 3D `public/3d/<nama>.png` dari **3dicons.co gaya "premium"**
   (hitam doff + emas, CC0; URL: `https://3dicons.sgp1.cdn.digitaloceanspaces.com/v1/dynamic/premium/<nama>-dynamic-premium.png`).
@@ -68,7 +71,7 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
 | `RodaPjBL.vue` | 16 | 7 elemen Gold Standard PBL + "di era AI" (`clicks: 8`) |
 | `AlurPjBL.vue` | 17 | 6 sintaks PjBL, peran AI guru vs siswa + "tetap manusia" (`clicks: 7`) |
 | `SkalaAI.vue` | 18 | AI Assessment Scale 1–5 + pemetaan per tahap proyek (`clicks: 6`) |
-| `JadwalPraktik.vue` | 23 | garis waktu hands-on 11.30–12.30 |
+| `JadwalPraktik.vue` | 23 | garis waktu hands-on 10.15–11.15 |
 | `Benda3D.vue` | banyak | objek 3D: animasi masuk tiap slide dibuka + gerak terus-menerus; ekspor = diam |
 | `RobotAI.vue` | 4, 13, 22, 28, 30 | maskot robot 3D Lottie (`public/lottie/robot-<pose>.json`: halo/pikir/kerja/macet); main hanya saat slide aktif, ekspor = frame diam |
 | `HitungMundur.vue` | 24–27, 29 | hitung mundur per langkah (10/10/10/20 mnt) & presentasi 3 mnt; klik angka = mulai/jeda |

@@ -8,7 +8,7 @@ const diam = isPrintMode.value || (typeof window !== 'undefined' && window.match
 
 const W = 1120, H = 150
 const titik = [
-  { x: 40, y: 120, nama: 'bertanya ke AI', jam: 'sesi 1' },
+  { x: 40, y: 120, nama: 'bertanya ke AI', jam: 'sesi 2' },
   { x: 380, y: 92, nama: 'merancang proyek', jam: 'sesi 3' },
   { x: 720, y: 58, nama: 'membuat media', jam: 'praktik' },
   { x: 1060, y: 24, nama: 'dipamerkan', jam: 'presentasi' },

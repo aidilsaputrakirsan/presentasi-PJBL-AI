@@ -1,11 +1,11 @@
 # Kuis Pasca — AI & PjBL di Kelas (Wayground)
 
-**Format:** live, 15 soal (13 pilihan ganda, 2 checkbox), dinilai otomatis, ±13 menit. Label: [S1] Sesi 1 AI · [S3] Sesi 3 PjBL · [PR] praktik & presentasi. Soal pra dan pasca SAMA agar peningkatannya bisa dibandingkan (Wayground mengacak urutan soal & opsi).
-**Kapan:** 13.50, setelah presentasi & refleksi. **Impor:** [kuis-pasca.xlsx](kuis-pasca.xlsx) — dengan pembahasan.
+**Format:** live, 15 soal (13 pilihan ganda, 2 checkbox), dinilai otomatis, ±13 menit. Label: [S2] Sesi 2 AI · [S3] Sesi 3 PjBL · [PR] praktik & presentasi. Soal pra dan pasca SAMA agar peningkatannya bisa dibandingkan (Wayground mengacak urutan soal & opsi).
+**Kapan:** 11.50–12.00, di akhir presentasi & refleksi. **Impor:** [kuis-pasca.xlsx](kuis-pasca.xlsx) — dengan pembahasan.
 
 Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar/terkecil.
 
-**1. [Multiple Choice, 45 dtk]** [S1] ChatGPT, Gemini, dan Claude menghasilkan jawaban dengan cara…  
+**1. [Multiple Choice, 45 dtk]** [S2] ChatGPT, Gemini, dan Claude menghasilkan jawaban dengan cara…  
 - a. Mencari jawaban di internet secara langsung setiap kali ditanya
 - b. Menebak kata berikutnya yang paling mungkin berdasarkan pola dari data latih ✅
 - c. Mengambil jawaban dari database fakta yang sudah diperiksa manusia
@@ -13,7 +13,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Model bahasa menebak kata berikutnya yang paling mungkin. Karena itu jawabannya bisa terdengar yakin padahal keliru. *(Rujukan: slide 5)*
 
-**2. [Multiple Choice, 60 dtk]** [S1] Siswa mengumpulkan laporan berisi kalimat: "Menurut penelitian, PjBL menaikkan nilai 23%" yang ia dapat dari AI, tanpa sumber. Sikap guru yang PALING tepat adalah…  
+**2. [Multiple Choice, 60 dtk]** [S2] Siswa mengumpulkan laporan berisi kalimat: "Menurut penelitian, PjBL menaikkan nilai 23%" yang ia dapat dari AI, tanpa sumber. Sikap guru yang PALING tepat adalah…  
 - a. Menerima, karena AI dilatih dari banyak sumber yang terpercaya
 - b. Melarang siswa memakai AI untuk tugas apa pun
 - c. Meminta siswa menunjukkan sumber aslinya, karena AI bisa mengarang angka ✅
@@ -21,7 +21,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > AI bisa berhalusinasi: mengarang angka dan sumber yang terdengar meyakinkan. Kebiasaan yang perlu dibangun: "sumbernya mana?" *(Rujukan: slide 5–6)*
 
-**3. [Multiple Choice, 60 dtk]** [S1] Dalam tes 100 pertanyaan fakta, AI A menjawab hampir semuanya (24 benar, 75 salah), sedangkan AI B sering bilang "tidak tahu" (22 benar, 26 salah). Kesimpulan yang PALING tepat adalah…  
+**3. [Multiple Choice, 60 dtk]** [S2] Dalam tes 100 pertanyaan fakta, AI A menjawab hampir semuanya (24 benar, 75 salah), sedangkan AI B sering bilang "tidak tahu" (22 benar, 26 salah). Kesimpulan yang PALING tepat adalah…  
 - a. AI A lebih baik karena jawaban benarnya lebih banyak
 - b. AI B lebih bisa dipercaya karena jauh lebih jarang salah ✅
 - c. Keduanya sama saja karena jawaban benarnya hampir sama
@@ -29,7 +29,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Benarnya hampir sama, tetapi AI A salah 75 kali. Menebak membuat AI terlihat pintar, padahal lebih sering salah. (OpenAI, Sep 2025, SimpleQA) *(Rujukan: slide 6)*
 
-**4. [Multiple Choice, 60 dtk]** [S1] Guru mengetik "Buatkan soal tentang ekosistem" dan hasilnya terlalu umum. Perbaikan yang PALING berpengaruh adalah…  
+**4. [Multiple Choice, 60 dtk]** [S2] Guru mengetik "Buatkan soal tentang ekosistem" dan hasilnya terlalu umum. Perbaikan yang PALING berpengaruh adalah…  
 - a. Mengulang perintah yang sama sampai hasilnya berbeda
 - b. Menambahkan konteks: kelas, kondisi siswa, jumlah dan bentuk soal, serta batasan ✅
 - c. Berpindah ke aplikasi AI lain yang lebih baru
@@ -37,7 +37,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Hasil AI hanya sebaik konteks yang diberikan: peran, konteks kelas, tugas, format, dan batasan. *(Rujukan: slide 8)*
 
-**5. [Multiple Choice, 45 dtk]** [S1] Guru meminta AI membuatkan simulasi gerak parabola yang bisa langsung dibuka siswa di HP. Ini termasuk anak tangga pemakaian AI yang mana?  
+**5. [Multiple Choice, 45 dtk]** [S2] Guru meminta AI membuatkan simulasi gerak parabola yang bisa langsung dibuka siswa di HP. Ini termasuk anak tangga pemakaian AI yang mana?  
 - a. 01 Bertanya
 - b. 02 Memberi konteks
 - c. 03 Membuat ✅
@@ -45,7 +45,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Anak tangga 03: hasilnya bukan teks, tetapi media interaktif (Gemini Canvas, Claude Artifacts, ChatGPT Canvas). *(Rujukan: slide 7, 9)*
 
-**6. [Multiple Choice, 60 dtk]** [S1] Yang membedakan agen AI (Claude Code, Antigravity, Codex) dari chatbot biasa adalah…  
+**6. [Multiple Choice, 60 dtk]** [S2] Yang membedakan agen AI (Claude Code, Antigravity, Codex) dari chatbot biasa adalah…  
 - a. Agen AI selalu gratis dan tidak perlu instalasi
 - b. Agen AI bisa membuat rencana, menulis banyak berkas, menjalankan hasilnya, dan memperbaiki error sendiri ✅
 - c. Agen AI tidak pernah salah karena memeriksa ke internet
@@ -53,7 +53,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Agen bekerja beberapa langkah sendiri. Kekurangannya: perlu instalasi dan umumnya berlangganan. *(Rujukan: slide 10)*
 
-**7. [Checkbox, 90 dtk]** [S1] Pilih SEMUA data yang TIDAK boleh dimasukkan ke layanan AI umum.  
+**7. [Checkbox, 90 dtk]** [S2] Pilih SEMUA data yang TIDAK boleh dimasukkan ke layanan AI umum.  
 - a. Daftar nama siswa beserta nilainya ✅
 - b. NISN dan nomor HP orang tua ✅
 - c. Catatan BK tentang kondisi keluarga siswa ✅
@@ -62,7 +62,7 @@ Bahas hasil: bandingkan rata-rata pra vs pasca dan soal dengan kenaikan terbesar
 
 > Data anak termasuk data pribadi spesifik (UU No. 27/2022). Ringkasan angka tanpa identitas dan materi buku boleh. *(Rujukan: slide 11)*
 
-**8. [Multiple Choice, 60 dtk]** [S1] Sekolah ingin mulai memakai AI secara bertanggung jawab. Langkah awal yang PALING tepat adalah…  
+**8. [Multiple Choice, 60 dtk]** [S2] Sekolah ingin mulai memakai AI secara bertanggung jawab. Langkah awal yang PALING tepat adalah…  
 - a. Membeli aplikasi AI khusus untuk seluruh guru
 - b. Melarang AI sampai ada aturan dari dinas
 - c. Menulis aturan pemakaian AI dan membiasakan mencatat pemakaiannya ✅

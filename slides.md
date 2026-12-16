@@ -42,13 +42,13 @@ class: sampul
 <p class="redup">Dosen Sistem Informasi, Institut Teknologi Kalimantan</p>
 </div>
 <div style="text-align:right">
-<p class="redup mono" style="font-size:14px">sesi 1 · sesi 3 · praktik · presentasi</p>
+<p class="redup mono" style="font-size:14px">sesi 2 · sesi 3 · praktik · presentasi</p>
 </div>
 </div>
 
 <!--
-Pembuka: "Hari ini kita berjalan di satu jalur: pagi kita kenali AI-nya, setelah coffee break kita kenali PjBL-nya,
-siang kita gabungkan: Bapak/Ibu merancang proyek dan membuat media dengan AI, lalu dipamerkan."
+Pembuka: "Hari ini kita berjalan di satu jalur: setelah sesi psikologi anak kita kenali AI-nya, lalu PjBL-nya,
+sesudah itu kita gabungkan: Bapak/Ibu merancang proyek dan membuat media dengan AI, lalu dipamerkan."
 -->
 
 ---
@@ -59,22 +59,22 @@ bagian: Peta hari ini
 
 <div style="margin-top:34px">
 <div class="baris" style="grid-template-columns:110px 260px 1fr;border-top:none" v-click>
-<span class="label-kolom">08.30</span>
-<span class="nama">Sesi 1 · AI</span>
+<span class="label-kolom">09.30</span>
+<span class="nama">Sesi 2 · AI</span>
 <span class="ket">Cara kerja AI dan batasnya</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
-<span class="label-kolom">10.45</span>
+<span class="label-kolom">10.00</span>
 <span class="nama">Sesi 3 · PjBL</span>
 <span class="ket">Kenapa proyek makin penting</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
-<span class="label-kolom">11.30</span>
+<span class="label-kolom">10.15</span>
 <span class="nama">Praktik</span>
 <span class="ket">Satu rancangan, satu media</span>
 </div>
 <div class="baris" style="grid-template-columns:110px 260px 1fr" v-click>
-<span class="label-kolom">13.15</span>
+<span class="label-kolom">11.15</span>
 <span class="nama">Presentasi</span>
 <span class="ket">Pamer hasil, saling memberi masukan</span>
 </div>
@@ -86,7 +86,7 @@ bagian: Peta hari ini
 </div>
 
 <!--
-Ini pertanyaan yang kita bawa sepanjang hari. Sesi 2 (psikologi anak) dibawakan narasumber lain — kaitkan di akhir sesi 1.
+Ini pertanyaan yang kita bawa sepanjang hari. Sesi 1 (psikologi anak, 08.30) dibawakan narasumber lain — kaitkan di pembuka sesi ini.
 -->
 
 ---
@@ -122,7 +122,7 @@ bagian: Pembuka
 ---
 layout: center
 class: malam
-bagian: Sesi 1 · Pengenalan AI
+bagian: Sesi 2 · Pengenalan AI
 ---
 
 <div style="max-width:1120px">
@@ -138,12 +138,13 @@ bagian: Sesi 1 · Pengenalan AI
 <!--
 POLLING HIDUP: peserta pindai QR (boleh pilih >1). Batang bertambah langsung. Sebelum acara klik "kosongkan" agar sisa gladi hilang.
 Cadangan kalau internet mati: angkat tangan per butir.
+SESI 2 = 30 MENIT: polling 2 · penebak kata 3 · tangga 4 · konteks 4 · demo Canvas 6 · data pribadi 4 · penutup 2 (+ pembuka ±3). Slide SimpleQA, demo agen, GuruPintar DISEMBUNYIKAN (hide: true) — tampilkan lagi kalau waktu longgar.
 2 menit. Hitung kasar per butir. Hampir pasti yang terbanyak: membuat soal & modul ajar.
 Catat: sebagian besar pemakaian masih "bertanya" — nanti jadi anak tangga 01.
 -->
 
 ---
-bagian: Sesi 1 · Otak AI
+bagian: Sesi 2 · Otak AI
 clicks: 3
 ---
 
@@ -162,7 +163,8 @@ Kaitkan: siswa menyalin angka dan "sumber" palsu ke laporan — guru perlu kebia
 -->
 
 ---
-bagian: Sesi 1 · Otak AI
+hide: true
+bagian: Sesi 2 · Otak AI
 ---
 
 # AI seperti siswa saat ujian pilihan ganda: <span class="biru">menebak lebih untung daripada diam</span>
@@ -191,7 +193,7 @@ Riset OpenAI menyimpulkan halusinasi muncul karena pelatihan dan penilaian model
 -->
 
 ---
-bagian: Sesi 1 · Tangga pemakaian AI
+bagian: Sesi 2 · Tangga pemakaian AI
 clicks: 5
 ---
 
@@ -208,7 +210,7 @@ Catatan: nama produk bisa berubah cepat; cek ulang mana yang gratis sebelum acar
 -->
 
 ---
-bagian: Sesi 1 · Anak tangga 02
+bagian: Sesi 2 · Anak tangga 02
 ---
 
 # Hasil AI hanya sebaik <span class="biru">konteks yang kita berikan</span>
@@ -242,7 +244,7 @@ Tingkat berikutnya dari anak tangga 02: unggah dokumen sendiri (buku, modul) ke 
 -->
 
 ---
-bagian: Sesi 1 · Anak tangga 03
+bagian: Sesi 2 · Anak tangga 03
 clicks: 1
 ---
 
@@ -270,7 +272,8 @@ Ini anak tangga yang kita praktikkan siang nanti.
 -->
 
 ---
-bagian: Sesi 1 · Anak tangga 04
+hide: true
+bagian: Sesi 2 · Anak tangga 04
 ---
 
 # Agen AI: <span class="biru">menulis, menjalankan, memperbaiki</span>
@@ -294,7 +297,7 @@ Pesan: ini bukan untuk semua guru hari ini, tapi menunjukkan arah. Siswa kelas X
 -->
 
 ---
-bagian: Sesi 1 · Batas
+bagian: Sesi 2 · Batas
 ---
 
 # Satu hal yang tidak boleh diserahkan ke AI: <span class="biru">data pribadi siswa</span>
@@ -328,7 +331,8 @@ Bukan untuk menakuti — cukup kebiasaan: anonimkan dulu, baru tempel.
 -->
 
 ---
-bagian: Sesi 1 · Contoh di sekolah
+hide: true
+bagian: Sesi 2 · Contoh di sekolah
 ---
 
 # Sekolah yang memakai AI perlu <span class="biru">aturan tertulis dan catatan pemakaian</span>
@@ -359,7 +363,7 @@ Bukan untuk jualan. Pesannya: sekolah tidak perlu aplikasi khusus untuk memulai 
 ---
 layout: center
 class: malam
-bagian: Sesi 1 · Penutup
+bagian: Sesi 2 · Penutup
 ---
 
 <div class="flex items-center gap-10" style="max-width:1080px">
@@ -368,13 +372,13 @@ bagian: Sesi 1 · Penutup
 
 # Kalau jawaban bisa dibuat AI dalam sepuluh detik, <span class="biru">apa yang sebenarnya kita nilai?</span>
 
-<p class="redup" style="font-size:22px;margin-top:26px;max-width:860px">Kita jawab di Sesi 3. Sebelumnya, Sesi 2: bagaimana anak belajar.</p>
+<p class="redup" style="font-size:22px;margin-top:26px;max-width:860px">Kita jawab sekarang, di Sesi 3.</p>
 </div>
 </div>
 
 <!--
-Jembatan ke Sesi 2 (Psikologi Anak). Q&A sesi 1 & 2 digabung setelah sesi 2.
-Pertanyaan cadangan untuk Q&A: "Bagaimana kalau siswa tetap menyalin dari AI?" → jawabannya di Sesi 3 (desain tugas).
+Jembatan langsung ke Sesi 3 (tanpa jeda). Sambungkan dengan Sesi 1 psikologi anak: cara anak belajar → kenapa proyek.
+Pertanyaan cadangan: "Bagaimana kalau siswa tetap menyalin dari AI?" → jawabannya di Sesi 3 (desain tugas).
 -->
 
 ---
@@ -394,10 +398,17 @@ bagian: Sesi 3 · PjBL
 </div>
 
 <!--
-Kembali ke pertanyaan penutup Sesi 1. Satu kalimat jawaban, lalu kita bongkar.
+Kembali ke pertanyaan penutup Sesi 2. Satu kalimat jawaban, lalu kita bongkar.
+SESI 3 = 15 MENIT: slide ini 1 mnt · langkah PjBL 6 mnt · skala AI 4 mnt · contoh proyek 3 mnt, lalu langsung praktik.
+Slide "yang bergeser", "tujuh elemen", "jejak belajar", "kurikulum" DISEMBUNYIKAN (hide: true); sebut lisan saja:
+- Tugas yang mudah disalin AI (ringkasan, esai umum) perlu diubah jadi tugas berbasis konteks lokal + proses.
+- Gold Standard PBL: pertanyaan menantang, inkuiri berkelanjutan, autentik, suara siswa, refleksi, kritik & revisi, produk publik.
+- Nilai jejak belajar (draf, catatan, refleksi), bukan hanya produk.
+- Sejalan dengan pembelajaran mendalam & kokurikuler (Permendikdasmen 13/2025 — verifikasi).
 -->
 
 ---
+hide: true
 bagian: Sesi 3 · Yang bergeser
 ---
 
@@ -415,6 +426,7 @@ Keempat perubahan ini adalah ciri PjBL. Jadi PjBL bukan metode baru yang menamba
 -->
 
 ---
+hide: true
 bagian: Sesi 3 · Tujuh elemen
 clicks: 8
 ---
@@ -505,6 +517,7 @@ SMP juga bisa: pertanyaannya sama, cakupannya diperkecil.
 -->
 
 ---
+hide: true
 bagian: Sesi 3 · Penilaian
 ---
 
@@ -531,6 +544,7 @@ Siswa yang jujur menulis jejak AI tidak dihukum; yang dinilai adalah penilaian k
 -->
 
 ---
+hide: true
 bagian: Sesi 3 · Kurikulum
 ---
 
@@ -569,7 +583,7 @@ bagian: Praktik
 <div class="flex items-center gap-10" style="max-width:1080px">
 <RobotAI pose="kerja" :ukuran="250" />
 <div>
-<p class="label-kolom">11.30 · praktik</p>
+<p class="label-kolom">10.15 · praktik</p>
 
 # Satu jam ke depan: <span class="biru">satu rancangan proyek, satu media interaktif</span>
 
@@ -777,7 +791,7 @@ Baris terakhir penting: guru adalah pemilik konsep. AI salah konsep → guru yan
 -->
 
 ---
-bagian: Presentasi · 13.15
+bagian: Presentasi · 11.15
 ---
 
 # Tiga menit per kelompok, <span class="biru">lalu umpan balik</span>
@@ -801,7 +815,7 @@ bagian: Presentasi · 13.15
 
 <!--
 Protokol umpan balik yang sama bisa dipakai guru di kelas saat siswa memamerkan proyek (elemen kritik & revisi + produk publik).
-Jaga waktu: 35 menit, kemungkinan 6–8 kelompok.
+Jaga waktu: 45 menit (11.15–12.00), kemungkinan 6–8 kelompok; sisakan ±5 menit untuk refleksi + kuis pasca.
 -->
 
 ---

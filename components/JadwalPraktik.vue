@@ -1,5 +1,5 @@
 <script setup>
-// Garis waktu hands-on 11.30–12.30 (proporsional terhadap menit) + presentasi 13.15.
+// Garis waktu hands-on 10.15–11.15 (proporsional terhadap menit) + presentasi 11.15.
 // Ruas muncul berurutan saat slide dibuka; ekspor: langsung final.
 import { ref, watch } from 'vue'
 import { useIsSlideActive, useNav } from '@slidev/client'
@@ -14,11 +14,11 @@ watch(aktif, (a) => {
 }, { immediate: true })
 
 const ruas = [
-  { mulai: '11.30', menit: 5, nama: 'Kelompok', isi: '3–4 guru, satu rumpun mapel' },
-  { mulai: '11.35', menit: 20, nama: 'Rancang proyek', isi: 'pertanyaan pemantik → rancangan satu halaman', utama: true },
-  { mulai: '11.55', menit: 10, nama: 'Kritik & revisi', isi: 'AI berperan sebagai siswa yang kritis' },
-  { mulai: '12.05', menit: 20, nama: 'Buat media', isi: 'satu media interaktif untuk proyek itu', utama: true },
-  { mulai: '12.25', menit: 5, nama: 'Kumpulkan', isi: 'tautan + rancangan' },
+  { mulai: '10.15', menit: 5, nama: 'Kelompok', isi: '3–4 guru, satu rumpun mapel' },
+  { mulai: '10.20', menit: 20, nama: 'Rancang proyek', isi: 'pertanyaan pemantik → rancangan satu halaman', utama: true },
+  { mulai: '10.40', menit: 10, nama: 'Kritik & revisi', isi: 'AI berperan sebagai siswa yang kritis' },
+  { mulai: '10.50', menit: 20, nama: 'Buat media', isi: 'satu media interaktif untuk proyek itu', utama: true },
+  { mulai: '11.10', menit: 5, nama: 'Kumpulkan', isi: 'tautan + rancangan' },
 ]
 </script>
 
@@ -33,10 +33,10 @@ const ruas = [
         <span class="menit mono">{{ r.menit }} menit</span>
         <span class="isi">{{ r.isi }}</span>
       </div>
-      <div class="ujung"><span class="jam mono">12.30</span></div>
+      <div class="ujung"><span class="jam mono">11.15</span></div>
     </div>
     <div class="lanjut" :class="{ ya: jalan }">
-      <span class="mono jam">13.15</span>
+      <span class="mono jam">11.15</span>
       <span><b>Presentasi hasil</b>: 3 menit per kelompok, lalu umpan balik dari kelompok lain.</span>
     </div>
   </div>
