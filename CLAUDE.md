@@ -83,7 +83,7 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
 ## Belum selesai (TODO)
 - Slide 9: `public/demo-canvas.mp4` SUDAH ADA (rekaman asli Gemini Canvas, 29 dtk, 1280×578) + poster `demo-canvas.jpg`.
   Prompt perekamannya di `PROMPT-REKAMAN.md`. Slide 10: `public/demo-agen.mp4` terpasang (Antigravity, 117 dtk) tetapi baru sampai agen mulai bekerja; hasil aplikasi belum terekam.
-- Lembar praktik dijadikan halaman/tautan + QR untuk peserta (slide 23 menyebut "lembar praktik").
+- Lembar praktik SUDAH jadi halaman: `public/praktik/index.html` → https://myst-tech.com/presentasi-PJBL-AI/praktik/ (QR `public/qr-praktik.svg` di slide 23). Ubah isi prompt di sini DAN di LEMBAR-PRAKTIK.md + slide 24–28.
 - Verifikasi regulasi kurikulum (slide 21) & status gratis/berbayar alat AI.
 - Konfirmasi: jumlah peserta & kelompok, ketersediaan Wi-Fi/laptop, apakah guru punya akun belajar.id.
 

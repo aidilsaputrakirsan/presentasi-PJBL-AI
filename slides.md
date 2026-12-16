@@ -171,25 +171,25 @@ Kaitkan: siswa menyalin angka dan "sumber" palsu ke laporan — guru perlu kebia
 bagian: Sesi 1 · Otak AI
 ---
 
-# AI dilatih seperti siswa yang ujian pilihan ganda: <span class="biru">menebak lebih untung daripada diam</span>
+# AI seperti siswa saat ujian pilihan ganda: <span class="biru">menebak lebih untung daripada diam</span>
 
 <div class="grid gap-12" style="grid-template-columns: 1.25fr 1fr; margin-top:30px">
 <div>
-<p class="redup" style="font-size:16px;margin-bottom:14px">Tes SimpleQA, pertanyaan fakta singkat:</p>
+<p class="redup" style="font-size:16px;margin-bottom:14px">Dua AI diberi 100 pertanyaan fakta yang sama:</p>
 <TahuTidakTahu />
-<p style="font-size:17px;margin-top:6px">Benarnya mirip, <b>salahnya hampir tiga kali lipat.</b></p>
+<p style="font-size:17px;margin-top:6px">Benarnya hampir sama. <b>AI A salah 75 kali, AI B hanya 26.</b></p>
 </div>
 <div style="padding-top:34px">
-<p class="label-kolom">artinya untuk guru</p>
+<p class="label-kolom">kenapa AI menebak?</p>
 
-- Tanpa pengurangan nilai, **menebak** selalu untung
-- Model baru mulai bilang **“tidak tahu”**
-- Pakai AI untuk yang **bisa diperiksa sendiri**
+- Benar dapat nilai, **kosong dan salah sama-sama nol**
+- Jadi menebak **selalu untung**, siswa maupun AI
+- AI yang lebih baru mulai belajar bilang **“tidak tahu”**
 
 </div>
 </div>
 
-<p class="sumber">Sumber: OpenAI, “Why language models hallucinate” (Sep 2025), data SimpleQA dari GPT-5 system card; “tidak menjawab” = 100% − benar − salah.</p>
+<p class="sumber">Sumber: OpenAI, “Why language models hallucinate” (Sep 2025), tes SimpleQA. AI A = o4-mini, AI B = gpt-5-thinking-mini.</p>
 
 <!--
 Analogi ini biasanya langsung kena di guru: kalau salah tidak dikurangi nilainya, menebak selalu lebih untung.
@@ -598,11 +598,11 @@ bagian: Praktik · Alur
 
 <div class="grid gap-12" style="grid-template-columns: 1fr 1fr; margin-top:34px">
 <p style="margin:0;font-size:19px"><span class="label-kolom">dikumpulkan</span><br>Rancangan 1 halaman + tautan media</p>
-<p style="margin:0;font-size:19px"><span class="label-kolom">templat perintah</span><br>Ada di lembar praktik</p>
+<div class="ikuti"><img src="/qr-praktik.svg" alt="QR lembar praktik" style="width:120px;height:120px"><div><p class="label-kolom">lembar praktik · pindai</p><p style="font-size:19px"><b>Semua perintah, tinggal salin</b></p><p class="mono redup" style="font-size:14px">myst-tech.com/presentasi-PJBL-AI/praktik</p></div></div>
 </div>
 
 <!--
-Tautan/QR lembar praktik: TODO (bisa dari LEMBAR-PRAKTIK.md dijadikan halaman).
+QR → https://myst-tech.com/presentasi-PJBL-AI/praktik/ (public/praktik/index.html). Minta peserta memindai sekarang.
 -->
 
 ---

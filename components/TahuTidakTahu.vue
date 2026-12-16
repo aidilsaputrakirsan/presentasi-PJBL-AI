@@ -16,15 +16,15 @@ watch(aktif, (a) => {
 }, { immediate: true })
 
 const model = [
-  { nama: 'o4-mini', catatan: 'hampir selalu menjawab', benar: 24, tidak: 1, salah: 75 },
-  { nama: 'gpt-5-thinking-mini', catatan: 'berani bilang “tidak tahu”', benar: 22, tidak: 52, salah: 26 },
+  { nama: 'AI A', catatan: 'selalu menjawab', benar: 24, tidak: 1, salah: 75 },
+  { nama: 'AI B', catatan: 'berani bilang “tidak tahu”', benar: 22, tidak: 52, salah: 26 },
 ]
 </script>
 
 <template>
   <div class="ttt">
     <div class="legenda">
-      <span><i class="b" /> benar</span><span><i class="t" /> tidak menjawab</span><span><i class="s" /> salah (halusinasi)</span>
+      <span><i class="b" /> benar</span><span><i class="t" /> “tidak tahu”</span><span><i class="s" /> salah, tapi yakin</span>
     </div>
     <div v-for="(m, i) in model" :key="m.nama" class="model">
       <div class="atas"><b>{{ m.nama }}</b><span class="redup">{{ m.catatan }}</span></div>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Praktik · AI &amp; PjBL di Kelas</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --latar:#f6f7f9; --teks:#10131a; --redup:#4a5160; --samar:#7b8190; --garis:#e1e4ea; --biru:#1f62d6; --aksen:#0b7a6e; --merah:#c0392b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--latar); color:var(--teks); font:17px/1.55 'Plus Jakarta Sans', system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+  .mono, .label { font-family: 'JetBrains Mono', monospace; }
+  .label { font-size: 13px; color: var(--aksen); text-transform: lowercase; letter-spacing: .02em; margin: 0 0 6px; }
+  header .acara { font-size: 13px; color: var(--redup); margin: 0; }
+  h1 { font-size: 34px; line-height: 1.12; letter-spacing: -.03em; font-weight: 800; margin: 14px 0 10px; }
+  h1 span, .biru { color: var(--biru); }
+  h2 { font-size: 23px; letter-spacing: -.02em; margin: 0 0 4px; }
+  .redup { color: var(--redup); }
+  nav { position: sticky; top: 0; z-index: 5; background: rgba(246,247,249,.94); backdrop-filter: blur(6px);
+        border-bottom: 1px solid var(--garis); margin: 18px -20px 0; padding: 10px 20px; display: flex; gap: 8px; overflow-x: auto; }
+  nav a { flex: none; font: 600 13px 'JetBrains Mono', monospace; color: var(--redup); text-decoration: none; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--garis); background: #fff; }
+  section { padding-top: 34px; scroll-margin-top: 56px; }
+  .ringkas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; border-top: 1px solid var(--garis); padding-top: 16px; margin-top: 20px; }
+  .ringkas p { margin: 0; font-size: 15.5px; }
+  .peringatan { margin-top: 20px; font-size: 15.5px; color: var(--redup); }
+  .peringatan b { color: var(--merah); }
+  .prompt { position: relative; background:#fff; border:1px solid #cbd0d9; border-radius: 20px; padding: 36px 18px 58px; margin: 14px 0 10px;
+            box-shadow: 0 1px 2px rgba(16,19,26,.04), 0 12px 28px -18px rgba(16,19,26,.25); }
+  .prompt::before { content:'pesan ke AI'; position:absolute; top:12px; left:18px; font:12px 'JetBrains Mono', monospace; color: var(--samar); }
+  .prompt pre { margin:0; white-space: pre-wrap; font: 14.5px/1.55 'JetBrains Mono', monospace; color: var(--teks); }
+  .isian { color: var(--biru); background:#e9f0fc; border-radius:4px; padding:0 3px; }
+  .salin { position:absolute; right:12px; bottom:12px; border:0; border-radius: 999px; background: var(--teks); color:#fff;
+           font: 600 14px 'Plus Jakarta Sans', sans-serif; padding: 9px 16px; cursor: pointer; }
+  .salin.ok { background: var(--aksen); }
+  ul { padding-left: 20px; margin: 8px 0; } li { margin: 4px 0; }
+  .waktu { font: 13px 'JetBrains Mono', monospace; color: var(--samar); }
+  .skala { display:grid; grid-template-columns: repeat(5,1fr); gap: 6px; margin-top: 10px; font-size: 13.5px; }
+  .skala div { border-top: 3px solid var(--aksen); padding-top: 6px; line-height: 1.3; }
+  .skala b { display:block; font: 700 18px 'JetBrains Mono', monospace; }
+  .macet { border-top: 1px solid var(--garis); padding: 12px 0; }
+  .macet p { margin: 0; } .macet .mono { font-size: 14px; color: var(--biru); }
+  .macet button { margin-top: 6px; border:1px solid var(--garis); background:#fff; border-radius: 999px; font: 600 13px 'Plus Jakarta Sans', sans-serif; padding: 5px 12px; cursor:pointer; }
+  ol.urut { padding-left: 22px; }
+  .umpan { display:grid; grid-template-columns: 80px 1fr; gap: 6px 12px; }
+  .umpan b { color: var(--aksen); }
+  footer { margin-top: 44px; font-size: 13.5px; color: var(--samar); border-top:1px solid var(--garis); padding-top: 14px; }
+  @media (max-width: 520px) { h1 { font-size: 28px; } .ringkas { grid-template-columns: 1fr; } .skala { grid-template-columns: 1fr; } .skala div { display:flex; gap:10px; align-items:baseline; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="acara mono">Pelatihan Guru &amp; Tenaga Kependidikan (ToT)<br>SMA Katolik A. Adisutjipto, Balikpapan · 17 Desember 2026</p>
+  <h1>Lembar praktik: <span>merancang proyek PjBL bersama AI</span></h1>
+  <p class="redup">Buka <b>gemini.google.com</b> (pilih <b>Canvas</b>) atau <b>claude.ai</b>. Salin perintah, lalu ganti bagian <span class="isian">[biru]</span>.</p>
+  <div class="ringkas">
+    <p><span class="label">dikumpulkan 12.30</span><br>Rancangan 1 halaman (Google Docs kelompok) + tautan media</p>
+    <p><span class="label">presentasi 13.15</span><br>3 menit per kelompok</p>
+  </div>
+  <p class="peringatan"><b>Jangan masukkan data pribadi siswa</b> (nama + nilai, NIK/NISN, alamat, foto wajah, catatan BK). Pakai “Siswa A”, nomor absen, atau ringkasan angka.</p>
+</header>
+
+<nav>
+  <a href="#l1">1 · pemantik</a><a href="#l2">2 · rancangan</a><a href="#l3">3 · kritik</a><a href="#l4">4 · media</a><a href="#macet">macet?</a><a href="#presentasi">presentasi</a>
+</nav>
+
+<section id="l1">
+  <p class="label">langkah 1 · <span class="waktu">11.35 · ±10 menit</span></p>
+  <h2>Minta AI mengusulkan <span class="biru">pertanyaan pemantik</span></h2>
+  <div class="prompt"><pre>Kamu rekan guru yang berpengalaman merancang pembelajaran berbasis proyek (PjBL).
+
+Saya guru <span class="isian">[mapel]</span> kelas <span class="isian">[X / XI / XII]</span> di sebuah SMA di Balikpapan.
+Tujuan pembelajaran yang ingin dicapai: <span class="isian">[tempel tujuan pembelajaran]</span>
+
+Usulkan 5 pertanyaan pemantik untuk proyek 3 minggu.
+Syarat: dekat dengan kehidupan siswa di Balikpapan, tidak bisa dijawab hanya dengan mencari di internet, dan menghasilkan produk yang bisa dipamerkan.
+
+Jangan buat rancangan dulu. Tunggu saya memilih.</pre><button class="salin">Salin</button></div>
+  <p class="redup">Kurang cocok? Ketik: <span class="mono">Usulkan 5 lagi, lebih dekat ke lingkungan sekolah.</span></p>
+</section>
+
+<section id="l2">
+  <p class="label">langkah 2 · <span class="waktu">11.45 · ±10 menit</span></p>
+  <h2>Susun rancangan <span class="biru">dalam satu halaman</span></h2>
+  <div class="prompt"><pre>Saya pilih pertanyaan nomor <span class="isian">[n]</span>.
+
+Susun rancangan proyek 3 minggu dalam satu halaman:
+1. Pertanyaan pemantik
+2. Produk akhir dan siapa yang akan melihatnya
+3. Jadwal per minggu, dengan satu titik cek tiap minggu
+4. Rubrik: 4 kriteria × 4 tingkat
+5. Aturan AI untuk siswa per tahap, memakai skala 1 (tanpa AI) sampai 5 (eksplorasi AI)
+
+Pakai bahasa yang mudah dipahami siswa <span class="isian">[kelas]</span>.</pre><button class="salin">Salin</button></div>
+  <p class="label" style="margin-top:14px">periksa sendiri</p>
+  <ul><li>Bisa dikerjakan dengan fasilitas sekolah?</li><li>Rubrik menilai <b>proses</b>, bukan hanya hasil?</li><li>Ada tahap <b>tanpa AI</b>?</li></ul>
+  <p class="label" style="margin-top:14px">skala AI untuk siswa</p>
+  <div class="skala">
+    <div><b>1</b>Tanpa AI</div><div><b>2</b>AI untuk merencanakan</div><div><b>3</b>Berkolaborasi dengan AI</div><div><b>4</b>AI penuh</div><div><b>5</b>Eksplorasi AI</div>
+  </div>
+  <p class="redup" style="font-size:13px;margin-top:8px">Perkins, Furze, Roe &amp; MacVaugh (2024), AI Assessment Scale.</p>
+</section>
+
+<section id="l3">
+  <p class="label">langkah 3 · <span class="waktu">11.55 · ±10 menit</span></p>
+  <h2>Suruh AI <span class="biru">mengkritik rancangan sendiri</span></h2>
+  <div class="prompt"><pre>Sekarang berperanlah sebagai siswa kelas <span class="isian">[XI]</span> yang kritis dan sedikit malas.
+
+Baca rancangan proyek di atas, lalu sebutkan:
+1. Tiga bagian yang membosankan
+2. Dua bagian yang bisa diselesaikan dengan menyalin jawaban AI
+3. Satu hal yang membuat kamu benar-benar ingin mengerjakannya
+
+Setelah itu, kembali menjadi rekan guru dan usulkan perbaikan untuk nomor 1 dan 2.</pre><button class="salin">Salin</button></div>
+</section>
+
+<section id="l4">
+  <p class="label">langkah 4 · <span class="waktu">12.05 · ±20 menit</span></p>
+  <h2>Buat satu <span class="biru">media interaktif</span></h2>
+  <div class="prompt"><pre>Buatkan media interaktif satu halaman untuk proyek ini: <span class="isian">[simulasi / kuis / kalkulator / peta konsep]</span>.
+
+Siswa bisa <span class="isian">[apa yang dilakukan siswa: menggeser, mengisi angka, memilih jawaban]</span>, lalu melihat <span class="isian">[hasil yang ditampilkan]</span>.
+
+Bahasa Indonesia. Tampilan sederhana, huruf besar, bisa dibuka di HP.
+Jangan memakai data asli siswa.</pre><button class="salin">Salin</button></div>
+  <ul>
+    <li><b>Gemini:</b> pilih <b>Canvas</b> sebelum mengirim. <b>Claude:</b> hasilnya muncul di panel kanan.</li>
+    <li>Coba langsung, lalu minta perbaikan <b>satu per satu</b>.</li>
+    <li>Bagikan lewat <b>Share / Publish</b>, salin tautannya ke dokumen kelompok.</li>
+  </ul>
+</section>
+
+<section id="macet">
+  <p class="label">kalau macet</p>
+  <h2>Jelaskan <span class="biru">apa yang terlihat</span></h2>
+  <div class="macet"><p><b>Tombol tidak berfungsi</b></p><p class="mono">Saat saya klik tombol Mulai, tidak terjadi apa-apa. Perbaiki itu saja.</p><button class="salin-kecil">Salin</button></div>
+  <div class="macet"><p><b>Terlalu rumit</b></p><p class="mono">Sederhanakan untuk siswa kelas X. Cukup satu layar, maksimal tiga tombol.</p><button class="salin-kecil">Salin</button></div>
+  <div class="macet"><p><b>Berantakan di HP</b></p><p class="mono">Di layar HP tulisannya terpotong. Buat tampilan yang pas untuk layar kecil.</p><button class="salin-kecil">Salin</button></div>
+  <div class="macet"><p><b>Salah konsep</b></p><p class="mono">Rumus di bagian ini keliru. Yang benar: [rumus]. Perbaiki tanpa mengubah tampilan.</p><button class="salin-kecil">Salin</button></div>
+  <p><b>Satu perbaikan per pesan.</b> <span class="redup">Kalau semua diminta sekaligus, AI sering merusak bagian yang sudah benar.</span></p>
+</section>
+
+<section id="presentasi">
+  <p class="label">presentasi · <span class="waktu">13.15 · 3 menit per kelompok</span></p>
+  <h2>Yang dipresentasikan</h2>
+  <ol class="urut"><li>Pertanyaan pemantik</li><li>Demo media interaktif</li><li>Aturan AI per tahap</li><li>Satu hal yang diubah setelah dikritik AI</li></ol>
+  <p class="label" style="margin-top:16px">umpan balik dari kelompok lain</p>
+  <div class="umpan"><b>Suka</b><span>Satu hal yang ingin saya tiru</span><b>Tanya</b><span>Satu hal yang belum jelas</span><b>Usul</b><span>Satu saran perbaikan</span></div>
+</section>
+
+<footer>Aidil Saputra Kirsan · Institut Teknologi Kalimantan · aidil@lecturer.itk.ac.id</footer>
+</main>
+<script>
+  function salin(btn, teks) {
+    const ok = () => { const t = btn.textContent; btn.textContent = 'Tersalin'; btn.classList.add('ok'); setTimeout(() => { btn.textContent = t; btn.classList.remove('ok') }, 1600) }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(teks).then(ok)
+    else { const ta = document.createElement('textarea'); ta.value = teks; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); ok() }
+  }
+  document.querySelectorAll('.salin').forEach(b => b.addEventListener('click', () => salin(b, b.parentElement.querySelector('pre').innerText)))
+  document.querySelectorAll('.salin-kecil').forEach(b => b.addEventListener('click', () => salin(b, b.previousElementSibling.innerText)))
+</script>
+</body>
+</html>
