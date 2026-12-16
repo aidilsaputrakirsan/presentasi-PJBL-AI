@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi Gerak Parabola</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif; color: #10131a; background: #fff; }
+  .wrap { padding: 14px 16px; display: grid; gap: 10px; }
+  h1 { margin: 0; font-size: 18px; }
+  canvas { width: 100%; height: 210px; display: block; background: #f3f8ff; border-radius: 10px; }
+  .angka { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .angka div { border: 1px solid #e1e4ea; border-radius: 10px; padding: 6px 10px; }
+  .angka small { color: #4a5160; display: block; font-size: 12px; }
+  .angka b { font-size: 18px; }
+  .kontrol { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label { font-size: 13px; color: #4a5160; display: flex; justify-content: space-between; }
+  label b { color: #1f62d6; }
+  input[type=range] { width: 100%; accent-color: #1f62d6; }
+  .tombol { display: flex; gap: 8px; }
+  button { flex: 1; border: 0; border-radius: 10px; padding: 9px; font: 600 14px system-ui, sans-serif; cursor: pointer; background: #1f62d6; color: #fff; }
+  button.kedua { background: #eef1f5; color: #10131a; flex: none; padding: 9px 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Simulasi Gerak Parabola</h1>
+  <canvas id="c" width="1000" height="420"></canvas>
+  <div class="angka">
+    <div><small>Tinggi maksimum</small><b id="h">–</b> m</div>
+    <div><small>Jarak terjauh</small><b id="x">–</b> m</div>
+    <div><small>Waktu di udara</small><b id="t">–</b> s</div>
+  </div>
+  <div class="kontrol">
+    <div><label>Sudut lempar <b id="ls">45°</b></label><input id="sudut" type="range" min="0" max="90" value="45"></div>
+    <div><label>Kecepatan awal <b id="lv">20 m/s</b></label><input id="v" type="range" min="5" max="30" value="20"></div>
+  </div>
+  <div class="tombol"><button id="luncur">Luncurkan bola</button><button id="hapus" class="kedua">Hapus jejak</button></div>
+</div>
+<script>
+const g = 9.8, c = document.getElementById('c'), ctx = c.getContext('2d')
+const XMAX = 100, YMAX = 50, PAD = 34
+const px = x => PAD + x / XMAX * (c.width - PAD - 12), py = y => c.height - PAD - y / YMAX * (c.height - PAD - 12)
+let jejak = [], anim = null
+const nilai = () => { const a = +sudut.value * Math.PI / 180, v = +document.getElementById('v').value
+  return { a, v, T: 2 * v * Math.sin(a) / g, H: (v * Math.sin(a)) ** 2 / (2 * g), R: v * v * Math.sin(2 * a) / g } }
+function grid() {
+  ctx.clearRect(0, 0, c.width, c.height); ctx.strokeStyle = '#dde6f3'; ctx.fillStyle = '#7b8190'; ctx.font = '18px system-ui'; ctx.lineWidth = 1
+  for (let x = 0; x <= XMAX; x += 10) { ctx.beginPath(); ctx.moveTo(px(x), py(0)); ctx.lineTo(px(x), py(YMAX)); ctx.stroke(); ctx.fillText(x + 'm', px(x) - 12, c.height - 8) }
+  for (let y = 10; y <= YMAX; y += 10) { ctx.beginPath(); ctx.moveTo(px(0), py(y)); ctx.lineTo(px(XMAX), py(y)); ctx.stroke(); ctx.fillText(y + 'm', 0, py(y) + 6) }
+  ctx.fillStyle = '#bfe8c9'; ctx.fillRect(px(0), py(0), px(XMAX) - px(0), 6)
+}
+function lintasan(n, t1, warna, putus) {
+  ctx.beginPath(); ctx.strokeStyle = warna; ctx.lineWidth = 3; ctx.setLineDash(putus ? [8, 8] : [])
+  for (let t = 0; t <= t1; t += n.T / 120) { const x = n.v * Math.cos(n.a) * t, y = n.v * Math.sin(n.a) * t - g * t * t / 2; t ? ctx.lineTo(px(x), py(y)) : ctx.moveTo(px(x), py(y)) }
+  ctx.stroke(); ctx.setLineDash([])
+}
+function gambar(tSekarang) {
+  const n = nilai(); grid()
+  jejak.forEach(j => lintasan(j, j.T, '#b8c4d6', false))
+  lintasan(n, n.T, '#9db7e6', true)
+  const t = Math.min(tSekarang ?? 0, n.T), x = n.v * Math.cos(n.a) * t, y = n.v * Math.sin(n.a) * t - g * t * t / 2
+  if (tSekarang != null) lintasan(n, t, '#1f62d6', false)
+  ctx.fillStyle = '#c0392b'; ctx.beginPath(); ctx.arc(px(x), py(Math.max(y, 0)), 9, 0, 7); ctx.fill()
+  ls.textContent = sudut.value + '°'; lv.textContent = document.getElementById('v').value + ' m/s'
+  h.textContent = n.H.toFixed(2); document.getElementById('x').textContent = n.R.toFixed(2); document.getElementById('t').textContent = n.T.toFixed(2)
+}
+luncur.onclick = () => { cancelAnimationFrame(anim); const n = nilai(), mulai = performance.now()
+  const langkah = now => { const t = (now - mulai) / 1000 * 1.5; gambar(t); if (t < n.T) anim = requestAnimationFrame(langkah); else jejak.push(n) }
+  anim = requestAnimationFrame(langkah) }
+hapus.onclick = () => { jejak = []; gambar() }
+sudut.oninput = document.getElementById('v').oninput = () => { cancelAnimationFrame(anim); gambar() }
+gambar()
+// Saat ditanam di slide: teruskan tombol navigasi (clicker/panah) ke Slidev, kecuali sedang menggeser slider.
+addEventListener('keydown', e => {
+  if (parent === window) return
+  const nav = ['PageDown', 'PageUp', 'ArrowRight', 'ArrowLeft', ' ']
+  if (!nav.includes(e.key) || (e.target.type === 'range' && e.key.startsWith('Arrow'))) return
+  e.preventDefault(); document.activeElement?.blur(); parent.focus()
+  parent.dispatchEvent(new KeyboardEvent('keydown', { key: e.key, code: e.code, bubbles: true }))
+})
+</script>
+</body>
+</html>

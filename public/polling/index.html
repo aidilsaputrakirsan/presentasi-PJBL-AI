@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polling · AI &amp; PjBL di Kelas</title>
+<link rel="icon" href="../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f6f7f9; color: #10131a; font: 17px/1.5 'Plus Jakarta Sans', system-ui, sans-serif; }
+  main { max-width: 520px; margin: 0 auto; padding: 28px 20px 48px; }
+  .label { font: 13px 'JetBrains Mono', monospace; color: #0b7a6e; margin: 0; }
+  h1 { font-size: 28px; line-height: 1.15; letter-spacing: -.03em; margin: 8px 0 6px; } h1 span { color: #1f62d6; }
+  .redup { color: #4a5160; margin: 0 0 18px; font-size: 15px; }
+  label { display: flex; gap: 12px; align-items: center; background: #fff; border: 1px solid #cbd0d9; border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; cursor: pointer; font-weight: 600; }
+  label:has(input:checked) { border-color: #1f62d6; background: #e9f0fc; }
+  input { width: 22px; height: 22px; accent-color: #1f62d6; flex: none; }
+  button { width: 100%; border: 0; border-radius: 999px; background: #10131a; color: #fff; font: 700 17px 'Plus Jakarta Sans', sans-serif; padding: 15px; margin-top: 8px; cursor: pointer; }
+  button:disabled { opacity: .4; }
+  .selesai { text-align: center; padding-top: 40px; } .selesai b { font-size: 26px; display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="label">angkat tangan · polling</p>
+  <h1>Minggu ini, Bapak/Ibu memakai AI <span>untuk apa?</span></h1>
+  <div id="form">
+    <p class="redup">Boleh pilih lebih dari satu. Anonim.</p>
+    <div id="opsi"></div>
+    <button id="kirim" disabled>Kirim</button>
+  </div>
+  <div id="ok" class="selesai" hidden><b>Terima kasih!</b><span class="redup">Lihat hasilnya di layar.</span></div>
+</main>
+<script>
+const TOPIK = 'pjbl-adisutjipto-761ff7a7'
+const PILIHAN = ['Membuat soal atau kuis', 'Menyusun modul ajar', 'Mencari ide atau materi', 'Mengoreksi atau memberi nilai', 'Membuat gambar atau media', 'Belum pernah sama sekali']
+const kunci = 'polling-' + TOPIK
+let id = localStorage.getItem(kunci + '-id'); if (!id) { id = Math.random().toString(36).slice(2, 10); localStorage.setItem(kunci + '-id', id) }
+opsi.innerHTML = PILIHAN.map((p, i) => '<label><input type="checkbox" value="' + i + '">' + p + '</label>').join('')
+const dipilih = () => [...document.querySelectorAll('input:checked')].map(x => +x.value)
+opsi.onchange = e => {
+  if (e.target.value === '5' && e.target.checked) document.querySelectorAll('input').forEach(x => { if (x.value !== '5') x.checked = false })
+  else if (e.target.checked) document.querySelector('input[value="5"]').checked = false
+  kirim.disabled = !dipilih().length
+}
+kirim.onclick = async () => {
+  kirim.disabled = true; kirim.textContent = 'Mengirim…'
+  try {
+    await fetch('https://ntfy.sh/' + TOPIK, { method: 'POST', body: JSON.stringify({ id, p: dipilih() }) })
+    form.hidden = true; ok.hidden = false
+  } catch { kirim.disabled = false; kirim.textContent = 'Gagal, coba lagi' }
+}
+</script>
+</body>
+</html>

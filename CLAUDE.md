@@ -49,6 +49,9 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
   `melayang` / `berayun` / `putar`. Maksimal 1 objek per slide isi (sampul boleh beberapa).
 - Maskot: robot putih bergaya 3D dari LottieFiles (Lottie Simple License, dipilih user Des 2026) lewat `<RobotAI pose>`;
   roda gigi robot-kerja diwarnai ulang ke teal. Robot menggantikan objek 3dicons di slide yang memakainya (tetap 1 objek/slide).
+- Transisi slide: `transition: geser | geser-balik` (headmatter; CSS di styles/index.css) = geser halus kiri/kanan + isi slide muncul bertahap. Header/footer diam.
+- Slide 9: klik 1 → video diganti simulasi hidup `public/sim/parabola.html` (iframe, offline; buatan sendiri, BUKAN hasil Gemini — bisa diganti kode unduhan Canvas). Ekspor = poster video.
+- Slide Langkah 1–4 (`class: vt`, `transition: view-transition`): judul, kotak prompt & timer "bergerak" antar slide.
 - Teks slide dibuat SINGKAT (user minta dipersingkat): detail pindah ke catatan pembicara.
 - `.prompt` = templat perintah, digambar seperti kotak ketik chat (label "pesan ke AI" + tombol kirim).
   User menolak gaya kartu ber-border-kiri tebal (dianggap "AI slop"). Di slides.md, baris dipisah `<br>` dan indentasi `&nbsp;`
@@ -67,6 +70,8 @@ Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspo
 | `JadwalPraktik.vue` | 23 | garis waktu hands-on 11.30–12.30 |
 | `Benda3D.vue` | banyak | objek 3D: animasi masuk tiap slide dibuka + gerak terus-menerus; ekspor = diam |
 | `RobotAI.vue` | 4, 13, 22, 28, 30 | maskot robot 3D Lottie (`public/lottie/robot-<pose>.json`: halo/pikir/kerja/macet); main hanya saat slide aktif, ekspor = frame diam |
+| `HitungMundur.vue` | 24–27, 29 | hitung mundur per langkah (10/10/10/20 mnt) & presentasi 3 mnt; klik angka = mulai/jeda |
+| `PollingHidup.vue` | 4 | polling hidup: QR → `public/polling/` (HP) → ntfy.sh topik di `components/polling.config.js` (juga tertulis di polling/index.html) → batang di slide via SSE; satu suara/HP; tombol "kosongkan" |
 | `Tangkapan.vue` | 12 | video/gambar GuruPintar (dari SIMFONI, warna terang) |
 
 ## Data & sumber (jangan mengarang angka baru)

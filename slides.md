@@ -11,7 +11,7 @@ fonts:
   mono: JetBrains Mono
   weights: '400,500,600,700,800'
   italic: true
-transition: fade
+transition: geser | geser-balik
 drawings:
   persist: false
 layout: cover
@@ -124,26 +124,19 @@ class: malam
 bagian: Sesi 1 · Pengenalan AI
 ---
 
-<RobotAI pose="halo" :ukuran="300" class="absolute" style="right:70px;top:250px" />
-
-<div style="max-width:1000px">
+<div style="max-width:1120px">
 <p class="label-kolom">angkat tangan</p>
 
 # Minggu ini, Bapak/Ibu memakai AI <span class="biru">untuk apa?</span>
 
-<div style="margin-top:34px;font-size:24px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px">
-
-- Membuat soal atau kuis
-- Menyusun modul ajar
-- Mencari ide atau materi
-- Mengoreksi atau memberi nilai
-- Membuat gambar atau media
-- Belum pernah sama sekali
-
+<div style="margin-top:30px">
+<PollingHidup />
 </div>
 </div>
 
 <!--
+POLLING HIDUP: peserta pindai QR (boleh pilih >1). Batang bertambah langsung. Sebelum acara klik "kosongkan" agar sisa gladi hilang.
+Cadangan kalau internet mati: angkat tangan per butir.
 2 menit. Hitung kasar per butir. Hampir pasti yang terbanyak: membuat soal & modul ajar.
 Catat: sebagian besar pemakaian masih "bertanya" — nanti jadi anak tangga 01.
 -->
@@ -249,12 +242,14 @@ Tingkat berikutnya dari anak tangga 02: unggah dokumen sendiri (buku, modul) ke 
 
 ---
 bagian: Sesi 1 · Anak tangga 03
+clicks: 1
 ---
 
 # Satu paragraf, <span class="biru">jadi media untuk siswa</span>
 
 <div class="grid" style="grid-template-columns: 880px 1fr; gap:24px; margin-top:18px; align-items:start">
-<Tangkapan video="/demo-canvas.mp4" src="/demo-canvas.jpg" label="Rekaman Gemini Canvas: dari perintah ke simulasi gerak parabola" :tinggi="442" />
+<Tangkapan v-if="$clicks < 1 || $renderContext === 'print'" video="/demo-canvas.mp4" src="/demo-canvas.jpg" label="Rekaman Gemini Canvas: dari perintah ke simulasi gerak parabola · klik untuk mencoba langsung" :tinggi="442" />
+<figure v-else style="margin:0"><iframe src="./sim/parabola.html" title="Simulasi gerak parabola" style="width:100%;height:442px;border:1px solid #cbd0d9;border-radius:14px;background:#fff;display:block"></iframe><figcaption class="redup" style="font-size:14px;margin-top:6px">Coba langsung: geser sudut dan kecepatan, lalu luncurkan bola</figcaption></figure>
 <div class="langkah-demo">
 <p class="label-kolom">yang terjadi</p>
 <ol>
@@ -607,6 +602,7 @@ QR → https://myst-tech.com/presentasi-PJBL-AI/praktik/ (public/praktik/index.h
 
 ---
 bagian: Praktik · Langkah 1
+class: vt
 ---
 
 # Langkah 1: minta AI mengusulkan <span class="biru">pertanyaan pemantik</span>
@@ -632,6 +628,8 @@ Jangan buat rancangan dulu. Tunggu saya memilih.</p>
 - Kurang cocok? **“usulkan 5 lagi”**
 - Pilih satu
 
+<HitungMundur :menit="10" label="langkah 1 · 10 menit" style="margin-top:26px" />
+
 </div>
 </div>
 
@@ -641,6 +639,8 @@ Jangan buat rancangan dulu. Tunggu saya memilih.</p>
 
 ---
 bagian: Praktik · Langkah 2
+class: vt
+transition: view-transition
 ---
 
 # Langkah 2: susun rancangan proyek <span class="biru">dalam satu halaman</span>
@@ -665,6 +665,8 @@ Pakai bahasa yang mudah dipahami siswa<br>
 - Rubrik menilai **proses**?
 - Ada tahap **tanpa AI**?
 
+<HitungMundur :menit="10" label="langkah 2 · 10 menit" style="margin-top:26px" />
+
 </div>
 </div>
 
@@ -674,6 +676,8 @@ Pakai bahasa yang mudah dipahami siswa<br>
 
 ---
 bagian: Praktik · Langkah 3
+class: vt
+transition: view-transition
 ---
 
 # Langkah 3: suruh AI <span class="biru">mengkritik rancangan Bapak/Ibu sendiri</span>
@@ -695,7 +699,7 @@ usulkan perbaikan untuk nomor 1 dan 2.</p>
 <p class="label-kolom">kenapa</p>
 
 <p style="font-size:19px;margin-top:8px">Elemen <b>kritik &amp; revisi</b>, dicoba guru dulu.</p>
-<Benda3D nama="zoom" gerak="berayun" :ukuran="110" style="margin-top:18px" />
+<HitungMundur :menit="10" label="langkah 3 · 10 menit" style="margin-top:26px" />
 
 </div>
 </div>
@@ -706,6 +710,8 @@ usulkan perbaikan untuk nomor 1 dan 2.</p>
 
 ---
 bagian: Praktik · Langkah 4
+class: vt
+transition: view-transition
 ---
 
 # Langkah 4: buat satu media interaktif <span class="biru">untuk proyek itu</span>
@@ -726,6 +732,8 @@ bisa dibuka di HP. Jangan memakai data asli siswa.</p>
 - **Gemini:** pilih **Canvas**
 - **Claude:** panel kanan
 - Bagikan: **Share / Publish**
+
+<HitungMundur :menit="20" label="langkah 4 · 20 menit" style="margin-top:26px" />
 
 </div>
 </div>
@@ -786,7 +794,7 @@ bagian: Presentasi · 13.15
 <div class="baris" style="grid-template-columns:120px 1fr;border-top:none"><span class="nama aksen" style="font-size:21px">Suka</span><span class="ket">Yang ingin ditiru</span></div>
 <div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Tanya</span><span class="ket">Yang belum jelas</span></div>
 <div class="baris" style="grid-template-columns:120px 1fr"><span class="nama aksen" style="font-size:21px">Usul</span><span class="ket">Satu saran</span></div>
-<Benda3D nama="megaphone" gerak="putar" :ukuran="120" style="margin-top:20px" />
+<HitungMundur :menit="3" label="waktu presentasi" style="margin-top:26px" />
 </div>
 </div>
 
