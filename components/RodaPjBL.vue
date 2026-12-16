@@ -36,8 +36,8 @@ const sorot = (i) => (k.value >= 8 ? elemen[i].inti : aktif.value === i + 1)
       <circle :cx="C" :cy="C" :r="R" stroke="#e1e4ea" stroke-width="2" />
       <line v-for="(e, i) in elemen" :key="'g' + i" :x1="C" :y1="C" :x2="pos[i].x" :y2="pos[i].y" :stroke="sorot(i) ? '#1f62d6' : '#eceff3'" stroke-width="2" class="ubah" />
       <circle :cx="C" :cy="C" r="56" fill="#fff" stroke="#cbd0d9" stroke-width="1.5" />
-      <text :x="C" :y="C - 4" text-anchor="middle" fill="#10131a" style="font-size:15px;font-weight:800;font-family:'Plus Jakarta Sans'">tujuan</text>
-      <text :x="C" :y="C + 16" text-anchor="middle" fill="#10131a" style="font-size:15px;font-weight:800;font-family:'Plus Jakarta Sans'">belajar</text>
+      <text :x="C" :y="C - 4" text-anchor="middle" fill="#10131a" style="font-size:15px;font-weight:800;font-family:'Instrument Sans'">tujuan</text>
+      <text :x="C" :y="C + 16" text-anchor="middle" fill="#10131a" style="font-size:15px;font-weight:800;font-family:'Instrument Sans'">belajar</text>
       <g v-for="(e, i) in elemen" :key="e.nama">
         <circle :cx="pos[i].x" :cy="pos[i].y" :r="sorot(i) ? 15 : 11"
                 :fill="sorot(i) ? '#1f62d6' : k > i ? '#0b7a6e' : '#fff'"
@@ -45,7 +45,7 @@ const sorot = (i) => (k.value >= 8 ? elemen[i].inti : aktif.value === i + 1)
         <text :x="pos[i].x + (pos[i].kanan ? 24 : pos[i].kiri ? -24 : 0)" :y="pos[i].y + (pos[i].kanan || pos[i].kiri ? 5 : -24)"
               :text-anchor="pos[i].kanan ? 'start' : pos[i].kiri ? 'end' : 'middle'"
               :fill="sorot(i) ? '#1f62d6' : k > i ? '#10131a' : '#7b8190'"
-              style="font-size:15px;font-weight:700;font-family:'Plus Jakarta Sans'" class="ubah">{{ e.nama }}</text>
+              style="font-size:15px;font-weight:700;font-family:'Instrument Sans'" class="ubah">{{ e.nama }}</text>
       </g>
     </svg>
 
@@ -80,18 +80,18 @@ p { margin: 0; }
 .roda { display: grid; grid-template-columns: 690px 1fr; gap: 20px; align-items: center; }
 .ubah { transition: all .35s ease; }
 .panel { min-height: 280px; }
-.label { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 12px !important; }
+.label { font-family: 'DM Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 12px !important; }
 .judul { font-weight: 800; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em; color: #10131a; }
 .judul.redup { color: #10131a; }
 .biru { color: #1f62d6; }
 .isi { font-size: 20px; line-height: 1.45; color: #4a5160; margin-top: 16px !important; }
 .ai { font-size: 21px; line-height: 1.4; color: #10131a; font-weight: 600; margin-top: 18px !important; padding-top: 16px !important; border-top: 1px solid #e1e4ea; }
-.mono { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #1f62d6; font-weight: 500; }
+.mono { font-family: 'DM Mono', monospace; font-size: 15px; color: #1f62d6; font-weight: 500; }
 .ganti-enter-active, .ganti-leave-active { transition: opacity .25s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
 .ganti-enter-from { opacity: 0; transform: translateY(12px); }
 .ganti-leave-to { opacity: 0; transform: translateY(-8px); }
 .ringkas > div { display: grid; grid-template-columns: 28px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px solid #e1e4ea; font-size: 14px; align-items: baseline; }
-.ringkas .no { font-family: 'JetBrains Mono', monospace; color: #0b7a6e; font-size: 13px; }
+.ringkas .no { font-family: 'DM Mono', monospace; color: #0b7a6e; font-size: 13px; }
 .ringkas span:last-child { color: #4a5160; }
 @media (prefers-reduced-motion: reduce) { .ubah, .ganti-enter-active, .ganti-leave-active { transition: none; } }
 </style>

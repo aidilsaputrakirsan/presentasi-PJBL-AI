@@ -43,10 +43,10 @@ const model = [
 .legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
 .model { margin-bottom: 18px; }
 .atas { display: flex; gap: 12px; align-items: baseline; margin-bottom: 8px; font-size: 17px; }
-.atas b { font-family: 'JetBrains Mono', monospace; font-weight: 600; color: #10131a; }
+.atas b { font-family: 'DM Mono', monospace; font-weight: 600; color: #10131a; }
 .redup { color: #4a5160; font-size: 15px; }
 .bar { display: flex; height: 40px; border-radius: 8px; overflow: hidden; background: #eceff3; }
-.bar > span { display: flex; align-items: center; padding-left: 10px; font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; transition: width 1s cubic-bezier(.2,.7,.2,1); }
+.bar > span { display: flex; align-items: center; padding-left: 10px; font-family: 'DM Mono', monospace; font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; transition: width 1s cubic-bezier(.2,.7,.2,1); }
 .b { background: #0b7a6e; color: #fff; }
 .t { background: #d5d9e0; color: #10131a; }
 .s { background: #c0392b; color: #fff; }

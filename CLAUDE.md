@@ -39,6 +39,7 @@ User menolak tampilan "AI slop" dan gaya gelap untuk deck ini. Setiap ide inti =
 BUKAN grid kartu/badge/emoji/gradien. Label = mono huruf kecil (`.label-kolom`). Statement slide = `layout: center` + `class: malam`.
 Token `:root` di styles/index.css: latar `#f6f7f9`, teks `#10131a`, redup `#4a5160`, garis `#e1e4ea`, biru `#1f62d6`
 (bagian kunci judul), teal `#0b7a6e` (aksen/nomor), merah `#c0392b` (peringatan).
+Font (dipilih user Des 2026): judul **Instrument Serif** 54px (bagian `.biru` miring/italic), isi **Instrument Sans**, label/angka **DM Mono**.
 Judul = kalimat pernyataan dua warna; `v-mark` maks 1/slide; setiap angka luar wajib `.sumber`.
 Komponen klik: `useSlideContext().$clicks` + frontmatter `clicks: N`; mode ekspor menampilkan daftar ringkas.
 - Header (`global-top.vue`): judul · penanda 4 sesi (dibaca dari awalan `bagian`: Sesi 1 / Sesi 3 / Praktik /

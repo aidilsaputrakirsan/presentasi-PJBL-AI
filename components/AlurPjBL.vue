@@ -49,15 +49,15 @@ const majuPj = computed(() => (aktif.value === 0 ? 0 : aktif.value >= 7 ? pj : X
       <line :x1="x0" :x2="x1" :y1="Y" :y2="Y" stroke="#e1e4ea" stroke-width="2" stroke-dasharray="3 7" />
       <line :x1="x0" :x2="x1" :y1="Y" :y2="Y" stroke="#0b7a6e" stroke-width="3" class="maju" :style="{ strokeDasharray: pj, strokeDashoffset: pj - majuPj }" />
       <circle :cx="x0" :cy="Y" r="6" fill="#7b8190" />
-      <text :x="x0" :y="Y - 22" text-anchor="middle" fill="#4a5160" style="font-size:14px;font-family:'Plus Jakarta Sans'">masalah</text>
+      <text :x="x0" :y="Y - 22" text-anchor="middle" fill="#4a5160" style="font-size:14px;font-family:'Instrument Sans'">masalah</text>
       <path :d="`M${x1 - 10} ${Y - 9} L${x1} ${Y} L${x1 - 10} ${Y + 9}`" :stroke="k >= 6 ? '#0b7a6e' : '#cbd0d9'" stroke-width="3" />
-      <text :x="x1" :y="Y - 22" text-anchor="middle" :fill="k >= 6 ? '#10131a' : '#7b8190'" style="font-size:14px;font-weight:700;font-family:'Plus Jakarta Sans'">karya</text>
+      <text :x="x1" :y="Y - 22" text-anchor="middle" :fill="k >= 6 ? '#10131a' : '#7b8190'" style="font-size:14px;font-weight:700;font-family:'Instrument Sans'">karya</text>
       <g v-for="(g, i) in langkah" :key="g.no">
         <circle :cx="X[i]" :cy="Y" :r="aktif === i + 1 ? R + 4 : R" :fill="aktif > i + 1 ? '#0b7a6e' : '#fff'"
                 :stroke="aktif > i ? '#0b7a6e' : '#cbd0d9'" :stroke-width="aktif === i + 1 ? 3 : 2" class="titik" />
         <path v-if="aktif > i + 1" :d="`M${X[i] - 8} ${Y + 1} L${X[i] - 2} ${Y + 7} L${X[i] + 9} ${Y - 6}`" stroke="#fff" stroke-width="3.2" />
-        <text v-else :x="X[i]" :y="Y + 5" text-anchor="middle" :fill="aktif === i + 1 ? '#0b7a6e' : '#7b8190'" style="font-size:14px;font-weight:800;font-family:'JetBrains Mono'">{{ g.no }}</text>
-        <text :x="X[i]" :y="Y - 34" text-anchor="middle" :fill="aktif >= i + 1 ? '#10131a' : '#7b8190'" style="font-size:15px;font-weight:700;font-family:'Plus Jakarta Sans'">{{ g.pendek }}</text>
+        <text v-else :x="X[i]" :y="Y + 5" text-anchor="middle" :fill="aktif === i + 1 ? '#0b7a6e' : '#7b8190'" style="font-size:14px;font-weight:800;font-family:'DM Mono'">{{ g.no }}</text>
+        <text :x="X[i]" :y="Y - 34" text-anchor="middle" :fill="aktif >= i + 1 ? '#10131a' : '#7b8190'" style="font-size:15px;font-weight:700;font-family:'Instrument Sans'">{{ g.pendek }}</text>
       </g>
     </svg>
 
@@ -93,12 +93,12 @@ p { margin: 0; }
 .titik { transition: r .3s ease, fill .3s ease, stroke .3s ease; }
 .fokus { margin-top: 6px; border-top: 1px solid #e1e4ea; padding-top: 24px; min-height: 250px; }
 .dua { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; row-gap: 22px; }
-.label { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 10px !important; }
+.label { font-family: 'DM Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 10px !important; }
 .peran { font-weight: 700; font-size: 25px; line-height: 1.28; letter-spacing: -0.015em; color: #10131a; }
 .judul-langkah { grid-column: 1 / -1; font-weight: 800; font-size: 20px; color: #10131a; margin-bottom: -6px !important; }
-.mono-no { font-family: 'JetBrains Mono', monospace; color: #0b7a6e; font-size: 16px; margin-right: 8px; }
+.mono-no { font-family: 'DM Mono', monospace; color: #0b7a6e; font-size: 16px; margin-right: 8px; }
 .manusia { grid-column: 1 / -1; font-size: 19px; color: #4a5160; border-top: 1px solid #e1e4ea; padding-top: 16px !important; }
-.mono { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #c0392b; }
+.mono { font-family: 'DM Mono', monospace; font-size: 15px; color: #c0392b; }
 .akhir { padding-top: 10px; }
 .pertanyaan { font-weight: 800; font-size: 34px; line-height: 1.2; letter-spacing: -0.02em; color: #10131a; max-width: 980px; }
 .biru { color: #1f62d6; }
@@ -108,7 +108,7 @@ p { margin: 0; }
 .ganti-leave-to { opacity: 0; transform: translateY(-8px); }
 .ringkas { margin-top: 4px; border-top: 1px solid #e1e4ea; }
 .ringkas > div { display: grid; grid-template-columns: 40px 190px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid #e1e4ea; font-size: 14px; line-height: 1.35; align-items: baseline; }
-.ringkas .no { font-family: 'JetBrains Mono', monospace; color: #0b7a6e; font-size: 13px; }
+.ringkas .no { font-family: 'DM Mono', monospace; color: #0b7a6e; font-size: 13px; }
 .ringkas span:last-child { color: #4a5160; }
 @media (prefers-reduced-motion: reduce) { .maju, .titik, .ganti-enter-active, .ganti-leave-active { transition: none; } }
 </style>

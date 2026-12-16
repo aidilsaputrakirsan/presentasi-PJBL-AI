@@ -43,7 +43,7 @@ const ruas = [
 </template>
 
 <style scoped>
-.mono { font-family: 'JetBrains Mono', monospace; }
+.mono { font-family: 'DM Mono', monospace; }
 .pita { display: flex; gap: 6px; align-items: flex-start; }
 .ruas { display: flex; flex-direction: column; gap: 6px; min-width: 0; opacity: 0; transform: translateY(10px); transition: opacity .45s ease, transform .45s cubic-bezier(.2,.7,.2,1); }
 .ruas.ya { opacity: 1; transform: none; }

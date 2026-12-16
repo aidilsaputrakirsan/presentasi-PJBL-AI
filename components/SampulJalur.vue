@@ -1,7 +1,7 @@
 <script setup>
 // Sampul: alur hari ini sebagai satu jalur yang naik.
 // bertanya ke AI → merancang proyek → membuat media → dipamerkan. Titik kecil bergerak di sepanjang jalur (SMIL).
-// Ekspor / reduced-motion: titik diam.
+// Ekspor / reduced-motion: titik diam. Label titik pertama di ATAS titik (kalau di bawah, terpotong tepi SVG).
 import { useNav } from '@slidev/client'
 const { isPrintMode } = useNav()
 const diam = isPrintMode.value || (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -22,8 +22,8 @@ const d = `M${titik[0].x} ${titik[0].y} C 210 120, 230 92, ${titik[1].x} ${titik
     <path :d="d" stroke="#1f62d6" stroke-width="2.5" stroke-linecap="round" :class="{ garis: !diam }" />
     <g v-for="(t, i) in titik" :key="t.nama">
       <circle :cx="t.x" :cy="t.y" :r="i === 3 ? 9 : 7" :fill="i === 3 ? '#1f62d6' : '#fff'" :stroke="i === 3 ? '#1f62d6' : '#0b7a6e'" stroke-width="2.5" />
-      <text :x="t.x + (i === 3 ? -16 : 16)" :y="t.y + 30" :text-anchor="i === 3 ? 'end' : 'start'" fill="#10131a" style="font-size:16px;font-weight:700;font-family:'Plus Jakarta Sans'">{{ t.nama }}</text>
-      <text :x="t.x + (i === 3 ? -16 : 16)" :y="t.y + 49" :text-anchor="i === 3 ? 'end' : 'start'" fill="#0b7a6e" style="font-size:13px;font-family:'JetBrains Mono'">{{ t.jam }}</text>
+      <text :x="t.x + (i === 3 ? -16 : 16)" :y="t.y + (i === 0 ? -40 : 30)" :text-anchor="i === 3 ? 'end' : 'start'" fill="#10131a" style="font-size:16px;font-weight:700;font-family:'Instrument Sans'">{{ t.nama }}</text>
+      <text :x="t.x + (i === 3 ? -16 : 16)" :y="t.y + (i === 0 ? -21 : 49)" :text-anchor="i === 3 ? 'end' : 'start'" fill="#0b7a6e" style="font-size:13px;font-family:'DM Mono'">{{ t.jam }}</text>
     </g>
     <circle v-if="!diam" r="4" fill="#1f62d6">
       <animateMotion dur="6s" repeatCount="indefinite" :path="d" />

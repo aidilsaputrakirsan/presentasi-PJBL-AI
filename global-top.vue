@@ -49,21 +49,21 @@ const tampil = (b) => b.replace(/^(Sesi [13]|Praktik|Presentasi) · /, '')
 
 <style scoped>
 .kepala { position: absolute; left: 80px; right: 80px; top: 0; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
-  padding: 20px 0 10px; border-bottom: 1px solid #e1e4ea; font-family: 'Plus Jakarta Sans', sans-serif; }
+  padding: 20px 0 10px; border-bottom: 1px solid #e1e4ea; font-family: 'Instrument Sans', sans-serif; }
 .merek { font-weight: 800; font-size: 16px; letter-spacing: -0.01em; color: #10131a; }
 .dan { color: #7b8190; font-weight: 500; }
 .biru { color: #1f62d6; }
-.jalur { display: flex; gap: 18px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9aa0ad; }
+.jalur { display: flex; gap: 18px; font-family: 'DM Mono', monospace; font-size: 12px; color: #9aa0ad; }
 .ruas { display: flex; flex-direction: column; gap: 5px; transition: color .3s ease; }
 .ruas i { display: block; height: 3px; width: 100%; min-width: 64px; border-radius: 2px; background: #e1e4ea; transition: background .3s ease; }
 .ruas.lewat { color: #4a5160; }
 .ruas.lewat i { background: #0b7a6e; }
 .ruas.kini { color: #1f62d6; font-weight: 600; }
 .ruas.kini i { background: #1f62d6; }
-.bagian { justify-self: end; display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7b8190; }
+.bagian { justify-self: end; display: flex; align-items: center; gap: 10px; font-family: 'DM Mono', monospace; font-size: 13px; color: #7b8190; }
 .ikon { width: 32px; height: 32px; display: block; }
 .ikon-enter-active, .ikon-leave-active { transition: opacity .25s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
 .ikon-enter-from { opacity: 0; transform: translateY(6px) scale(.8); }
 .ikon-leave-to { opacity: 0; transform: translateY(-6px) scale(.8); }
-.kaki { position: absolute; right: 0; bottom: 0; padding: 0 80px 24px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7b8190; }
+.kaki { position: absolute; right: 0; bottom: 0; padding: 0 80px 24px; font-family: 'DM Mono', monospace; font-size: 13px; color: #7b8190; }
 </style>

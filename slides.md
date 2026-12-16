@@ -7,9 +7,10 @@ favicon: /favicon.svg
 aspectRatio: 16/9
 canvasWidth: 1280
 fonts:
-  sans: Plus Jakarta Sans
-  mono: JetBrains Mono
-  weights: '400,500,600,700,800'
+  sans: Instrument Sans
+  serif: Instrument Serif
+  mono: DM Mono
+  weights: '400,500,600,700'
   italic: true
 transition: geser | geser-balik
 drawings:
@@ -21,14 +22,14 @@ class: sampul
 <div>
 <p class="mono redup" style="font-size:16px;max-width:700px">Pelatihan Guru &amp; Tenaga Kependidikan (ToT)<br>SMA Katolik A. Adisutjipto, Balikpapan · Kamis, 17 Desember 2026</p>
 
-# AI dan PjBL di kelas: <span class="biru">dari bertanya, ke membuat</span>
+# AI dan PjBL di kelas:<br><span class="biru">dari bertanya, ke membuat</span>
 
-<p class="redup" style="font-size:23px;max-width:880px;margin-top:18px">Memakai AI untuk merancang proyek yang membuat siswa berpikir, bukan menyalin.</p>
+<p class="redup" style="font-size:23px;max-width:720px;margin-top:18px">Memakai AI untuk merancang proyek yang membuat siswa berpikir, bukan menyalin.</p>
 </div>
 
 <div class="tumpuk-3d">
 <Benda3D nama="computer" :ukuran="170" :miring="-4" style="position:absolute;right:110px;top:0" />
-<Benda3D nama="bulb" :ukuran="96" gerak="berayun" :tunda="0.25" :miring="12" style="position:absolute;right:300px;top:120px" />
+<Benda3D nama="bulb" :ukuran="96" gerak="berayun" :tunda="0.25" :miring="12" style="position:absolute;right:250px;top:215px" />
 <Benda3D nama="puzzle" :ukuran="92" gerak="putar" :tunda="0.45" :miring="-10" style="position:absolute;right:0;top:140px" />
 <Benda3D nama="chat-bubble" :ukuran="74" :tunda="0.65" :miring="8" :bayang="false" style="position:absolute;right:40px;top:-14px" />
 </div>

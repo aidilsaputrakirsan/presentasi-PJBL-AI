@@ -50,7 +50,7 @@ const kandidat = [
 <style scoped>
 .tebak { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; row-gap: 28px; }
 p { margin: 0; }
-.label { font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #0b7a6e; margin-bottom: 10px !important; }
+.label { font-family: 'DM Mono', monospace; font-size: 14px; color: #0b7a6e; margin-bottom: 10px !important; }
 .ilustrasi { color: #7b8190; }
 .gelembung { font-weight: 600; font-size: 21px; line-height: 1.35; border: 1px solid #cbd0d9; border-radius: 18px 18px 18px 4px; padding: 14px 18px; background: #fff; }
 .jawaban { font-weight: 700; font-size: 24px; line-height: 1.4; color: #10131a; }
@@ -74,6 +74,6 @@ p { margin: 0; }
 .biru { color: #1f62d6; }
 .kecil { font-size: 18px; color: #4a5160; margin-top: 10px !important; }
 .kecil b { color: #0b7a6e; }
-.mono { font-family: 'JetBrains Mono', monospace; }
+.mono { font-family: 'DM Mono', monospace; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>

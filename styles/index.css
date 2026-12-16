@@ -22,17 +22,17 @@
 .slidev-layout {
   background: transparent;
   color: var(--teks);
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Instrument Sans', sans-serif;
   font-size: 21px;
   line-height: 1.5;
   padding: 92px 80px 72px;
 }
 .slidev-layout h1 {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 800;
-  font-size: 46px;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: 54px;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
   color: var(--teks);
   max-width: 1100px;
   margin-bottom: 0;
@@ -51,8 +51,8 @@
 .kuning { color: var(--kuning) !important; }
 .redup { color: var(--redup) !important; }
 .samar { color: var(--samar) !important; }
-.mono { font-family: 'JetBrains Mono', monospace; font-feature-settings: 'tnum'; }
-.label-kolom { font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--aksen) !important; margin: 0; }
+.mono { font-family: 'DM Mono', monospace; font-feature-settings: 'tnum'; }
+.label-kolom { font-family: 'DM Mono', monospace; font-size: 14px; color: var(--aksen) !important; margin: 0; }
 
 /* Baris bernomor */
 .baris { display: grid; grid-template-columns: 64px 1fr 1fr; gap: 24px; padding: 16px 0; border-top: 1px solid var(--garis); align-items: center; }
@@ -71,7 +71,7 @@
 
 /* Sampul */
 .sampul.slidev-layout { padding: 60px 80px 52px; display: flex; flex-direction: column; justify-content: space-between; }
-.sampul h1 { font-size: 64px; max-width: 780px; }
+.sampul h1 { font-size: 70px; line-height: 1; max-width: 780px; }
 .tumpuk-3d { position: absolute; right: 80px; top: 96px; width: 420px; height: 280px; pointer-events: none; }
 .sampul .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; border-top: 1px solid var(--garis-kuat); padding-top: 16px; font-size: 17px; }
 .sampul .meta p { margin: 0; }
@@ -99,7 +99,7 @@
 
 /* Templat prompt: digambar seperti kotak ketik aplikasi chat (bukan kartu "callout" bergaris tebal).
    Label kecil di atas, tombol kirim bulat di kanan bawah. */
-.slidev-layout .prompt { position: relative; font-family: 'JetBrains Mono', monospace; font-size: 14.5px; line-height: 1.5; color: #10131a;
+.slidev-layout .prompt { position: relative; font-family: 'DM Mono', monospace; font-size: 14.5px; line-height: 1.5; color: #10131a;
   background: var(--permukaan); border: 1px solid var(--garis-kuat); border-radius: 22px; padding: 38px 24px 52px; margin: 0;
   white-space: normal; overflow: visible; box-shadow: 0 1px 2px rgba(16,19,26,.04), 0 12px 28px -18px rgba(16,19,26,.25); }
 .slidev-layout .prompt::before { content: 'pesan ke AI'; position: absolute; top: 14px; left: 24px; font-size: 12px; color: var(--samar); }
@@ -117,13 +117,13 @@
 .panah-teks::after { content: ''; position: absolute; right: -2px; top: -5px; border: solid var(--teks); border-width: 0 2px 2px 0; padding: 4px; transform: rotate(-45deg); }
 
 /* Penanda tempat rekaman/demo langsung */
-.demo { border: 1.5px dashed var(--garis-kuat); border-radius: var(--sudut); background: var(--permukaan); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: var(--samar); font-family: 'JetBrains Mono', monospace; font-size: 15px; gap: 8px; padding: 24px; }
-.demo b { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--teks); font-size: 20px; }
+.demo { border: 1.5px dashed var(--garis-kuat); border-radius: var(--sudut); background: var(--permukaan); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: var(--samar); font-family: 'DM Mono', monospace; font-size: 15px; gap: 8px; padding: 24px; }
+.demo b { font-family: 'Instrument Sans', sans-serif; color: var(--teks); font-size: 20px; }
 
 /* daftar langkah di samping video demo (slide 9, 10) */
 .langkah-demo ol { list-style: none; padding: 0; margin: 10px 0 0; counter-reset: l; }
 .langkah-demo li { counter-increment: l; font-size: 15px; line-height: 1.38; padding: 9px 0 9px 28px; position: relative; border-top: 1px solid var(--garis); margin: 0; }
-.langkah-demo li::before { content: counter(l, decimal-leading-zero); position: absolute; left: 0; top: 11px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--aksen); }
+.langkah-demo li::before { content: counter(l, decimal-leading-zero); position: absolute; left: 0; top: 11px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--aksen); }
 .langkah-demo .catatan-demo { font-size: 14px; line-height: 1.4; margin-top: 14px; }
 
 /* ── Transisi antarslide: geser halus + isi muncul bertahap ──
@@ -156,3 +156,6 @@
 .vt .prompt { view-transition-name: vt-prompt; }
 .vt .hm { view-transition-name: vt-waktu; }
 ::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.2,.7,.2,1); }
+
+/* ── Tipografi: judul serif editorial (Instrument Serif), bagian biru miring ── */
+.slidev-layout h1 .biru { font-style: italic; }

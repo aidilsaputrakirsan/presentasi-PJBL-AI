@@ -6,22 +6,23 @@
 <title>Lembar Praktik · AI &amp; PjBL di Kelas</title>
 <link rel="icon" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root { --latar:#f6f7f9; --teks:#10131a; --redup:#4a5160; --samar:#7b8190; --garis:#e1e4ea; --biru:#1f62d6; --aksen:#0b7a6e; --merah:#c0392b; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--latar); color:var(--teks); font:17px/1.55 'Plus Jakarta Sans', system-ui, sans-serif; }
+  body { margin:0; background:var(--latar); color:var(--teks); font:17px/1.55 'Instrument Sans', system-ui, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
-  .mono, .label { font-family: 'JetBrains Mono', monospace; }
+  .mono, .label { font-family: 'DM Mono', monospace; }
   .label { font-size: 13px; color: var(--aksen); text-transform: lowercase; letter-spacing: .02em; margin: 0 0 6px; }
   header .acara { font-size: 13px; color: var(--redup); margin: 0; }
-  h1 { font-size: 34px; line-height: 1.12; letter-spacing: -.03em; font-weight: 800; margin: 14px 0 10px; }
-  h1 span, .biru { color: var(--biru); }
+  h1 { font: 400 40px/1.05 'Instrument Serif', Georgia, serif; letter-spacing: -.01em; margin: 14px 0 10px; }
+  h1 span, .biru { color: var(--biru); } h1 span, h2 .biru { font-style: italic; }
+  h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 28px !important; }
   h2 { font-size: 23px; letter-spacing: -.02em; margin: 0 0 4px; }
   .redup { color: var(--redup); }
   nav { position: sticky; top: 0; z-index: 5; background: rgba(246,247,249,.94); backdrop-filter: blur(6px);
         border-bottom: 1px solid var(--garis); margin: 18px -20px 0; padding: 10px 20px; display: flex; gap: 8px; overflow-x: auto; }
-  nav a { flex: none; font: 600 13px 'JetBrains Mono', monospace; color: var(--redup); text-decoration: none; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--garis); background: #fff; }
+  nav a { flex: none; font: 600 13px 'DM Mono', monospace; color: var(--redup); text-decoration: none; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--garis); background: #fff; }
   section { padding-top: 34px; scroll-margin-top: 56px; }
   .ringkas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; border-top: 1px solid var(--garis); padding-top: 16px; margin-top: 20px; }
   .ringkas p { margin: 0; font-size: 15.5px; }
@@ -29,20 +30,20 @@
   .peringatan b { color: var(--merah); }
   .prompt { position: relative; background:#fff; border:1px solid #cbd0d9; border-radius: 20px; padding: 36px 18px 58px; margin: 14px 0 10px;
             box-shadow: 0 1px 2px rgba(16,19,26,.04), 0 12px 28px -18px rgba(16,19,26,.25); }
-  .prompt::before { content:'pesan ke AI'; position:absolute; top:12px; left:18px; font:12px 'JetBrains Mono', monospace; color: var(--samar); }
-  .prompt pre { margin:0; white-space: pre-wrap; font: 14.5px/1.55 'JetBrains Mono', monospace; color: var(--teks); }
+  .prompt::before { content:'pesan ke AI'; position:absolute; top:12px; left:18px; font:12px 'DM Mono', monospace; color: var(--samar); }
+  .prompt pre { margin:0; white-space: pre-wrap; font: 14.5px/1.55 'DM Mono', monospace; color: var(--teks); }
   .isian { color: var(--biru); background:#e9f0fc; border-radius:4px; padding:0 3px; }
   .salin { position:absolute; right:12px; bottom:12px; border:0; border-radius: 999px; background: var(--teks); color:#fff;
-           font: 600 14px 'Plus Jakarta Sans', sans-serif; padding: 9px 16px; cursor: pointer; }
+           font: 600 14px 'Instrument Sans', sans-serif; padding: 9px 16px; cursor: pointer; }
   .salin.ok { background: var(--aksen); }
   ul { padding-left: 20px; margin: 8px 0; } li { margin: 4px 0; }
-  .waktu { font: 13px 'JetBrains Mono', monospace; color: var(--samar); }
+  .waktu { font: 13px 'DM Mono', monospace; color: var(--samar); }
   .skala { display:grid; grid-template-columns: repeat(5,1fr); gap: 6px; margin-top: 10px; font-size: 13.5px; }
   .skala div { border-top: 3px solid var(--aksen); padding-top: 6px; line-height: 1.3; }
-  .skala b { display:block; font: 700 18px 'JetBrains Mono', monospace; }
+  .skala b { display:block; font: 700 18px 'DM Mono', monospace; }
   .macet { border-top: 1px solid var(--garis); padding: 12px 0; }
   .macet p { margin: 0; } .macet .mono { font-size: 14px; color: var(--biru); }
-  .macet button { margin-top: 6px; border:1px solid var(--garis); background:#fff; border-radius: 999px; font: 600 13px 'Plus Jakarta Sans', sans-serif; padding: 5px 12px; cursor:pointer; }
+  .macet button { margin-top: 6px; border:1px solid var(--garis); background:#fff; border-radius: 999px; font: 600 13px 'Instrument Sans', sans-serif; padding: 5px 12px; cursor:pointer; }
   ol.urut { padding-left: 22px; }
   .umpan { display:grid; grid-template-columns: 80px 1fr; gap: 6px 12px; }
   .umpan b { color: var(--aksen); }

@@ -44,16 +44,16 @@ const jalur = computed(() => {
         <line :x1="tapak[i].x" :x2="tapak[i].x + lebar" :y1="tapak[i].y" :y2="tapak[i].y"
               :stroke="aktif === i + 1 ? '#1f62d6' : k > i ? '#0b7a6e' : '#cbd0d9'" :stroke-width="aktif === i + 1 ? 5 : 3" class="tapak" />
         <text :x="tapak[i].x + 4" :y="tapak[i].y - 34" :fill="aktif === i + 1 ? '#1f62d6' : k > i ? '#0b7a6e' : '#7b8190'"
-              style="font-size:14px;font-weight:800;font-family:'JetBrains Mono'">{{ a.no }}</text>
+              style="font-size:14px;font-weight:800;font-family:'DM Mono'">{{ a.no }}</text>
         <text :x="tapak[i].x + 4" :y="tapak[i].y - 12" :fill="k > i ? '#10131a' : '#7b8190'"
-              style="font-size:21px;font-weight:800;font-family:'Plus Jakarta Sans';letter-spacing:-0.02em">{{ a.nama }}</text>
+              style="font-size:21px;font-weight:800;font-family:'Instrument Sans';letter-spacing:-0.02em">{{ a.nama }}</text>
       </g>
       <g class="muncul" :class="{ ya: k >= 5 }">
         <circle :cx="tapak[0].x + 200" :cy="tapak[0].y" r="9" fill="#c0392b" />
-        <text :x="tapak[0].x + 4" :y="tapak[0].y + 30" fill="#c0392b" style="font-size:15px;font-weight:700;font-family:'Plus Jakarta Sans'">kebanyakan kita di sini</text>
+        <text :x="tapak[0].x + 4" :y="tapak[0].y + 30" fill="#c0392b" style="font-size:15px;font-weight:700;font-family:'Instrument Sans'">kebanyakan kita di sini</text>
         <circle :cx="tapak[2].x + 200" :cy="tapak[2].y" r="9" fill="#1f62d6" />
-        <text :x="tapak[2].x + 4" :y="tapak[2].y + 30" fill="#1f62d6" style="font-size:15px;font-weight:700;font-family:'Plus Jakarta Sans'">praktik siang ini</text>
-        <text :x="tapak[3].x + 4" :y="tapak[3].y + 30" fill="#4a5160" style="font-size:15px;font-weight:700;font-family:'Plus Jakarta Sans'">saya demokan</text>
+        <text :x="tapak[2].x + 4" :y="tapak[2].y + 30" fill="#1f62d6" style="font-size:15px;font-weight:700;font-family:'Instrument Sans'">praktik siang ini</text>
+        <text :x="tapak[3].x + 4" :y="tapak[3].y + 30" fill="#4a5160" style="font-size:15px;font-weight:700;font-family:'Instrument Sans'">saya demokan</text>
       </g>
     </svg>
 
@@ -91,7 +91,7 @@ p { margin: 0; }
 .isi { display: grid; grid-template-columns: 130px 1fr; gap: 24px; align-items: start; }
 .besar { font-weight: 800; font-size: 88px; line-height: .9; letter-spacing: -0.04em; color: #0b7a6e; }
 .biru { color: #1f62d6 !important; }
-.nama { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 10px !important; }
+.nama { font-family: 'DM Mono', monospace; font-size: 15px; color: #0b7a6e; margin-bottom: 10px !important; }
 .pertanyaan { font-weight: 800; font-size: 28px; line-height: 1.22; letter-spacing: -0.02em; color: #10131a; max-width: 900px; }
 .contoh { font-size: 19px; line-height: 1.45; color: #4a5160; margin-top: 14px !important; max-width: 880px; }
 .ganti-enter-active, .ganti-leave-active { transition: opacity .25s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
@@ -99,7 +99,7 @@ p { margin: 0; }
 .ganti-leave-to { opacity: 0; transform: translateY(-8px); }
 .ringkas { margin-top: 8px; border-top: 1px solid #e1e4ea; }
 .ringkas > div { display: grid; grid-template-columns: 44px 190px 1fr; gap: 14px; padding: 9px 0; border-bottom: 1px solid #e1e4ea; font-size: 16px; align-items: baseline; }
-.ringkas .no { font-family: 'JetBrains Mono', monospace; color: #0b7a6e; font-size: 14px; }
+.ringkas .no { font-family: 'DM Mono', monospace; color: #0b7a6e; font-size: 14px; }
 .ringkas span:last-child { color: #4a5160; }
 @media (prefers-reduced-motion: reduce) { .tapak, .muncul, .ganti-enter-active, .ganti-leave-active { transition: none; } }
 </style>

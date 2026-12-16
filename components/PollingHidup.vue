@@ -72,12 +72,12 @@ const qr = import.meta.env.BASE_URL + 'qr-polling.svg'
 .trek { height: 22px; background: #eceff3; border-radius: 6px; overflow: hidden; }
 .trek span { display: block; height: 100%; background: #9db7e6; border-radius: 6px; transition: width .6s cubic-bezier(.2,.7,.2,1); }
 .puncak .trek span { background: #1f62d6; } .puncak .nama-p { font-weight: 700; }
-.n { font: 700 20px 'JetBrains Mono', monospace; text-align: right; }
+.n { font: 700 20px 'DM Mono', monospace; text-align: right; }
 .samping img { width: 190px; height: 190px; display: block; border-radius: 10px; }
 .samping p { margin: 6px 0 0; }
 .url { font-size: 12.5px; color: #4a5160; word-break: break-all; }
-.total { font-size: 18px; margin-top: 14px !important; } .total b { font: 700 30px 'JetBrains Mono', monospace; color: #1f62d6; }
-.status { font: 12px 'JetBrains Mono', monospace; color: #7b8190; display: flex; align-items: center; gap: 6px; }
+.total { font-size: 18px; margin-top: 14px !important; } .total b { font: 700 30px 'DM Mono', monospace; color: #1f62d6; }
+.status { font: 12px 'DM Mono', monospace; color: #7b8190; display: flex; align-items: center; gap: 6px; }
 .status i { width: 8px; height: 8px; border-radius: 50%; background: #c9ced8; } .status i.on { background: #0b7a6e; }
 .status button { all: unset; cursor: pointer; margin-left: auto; text-decoration: underline; }
 </style>

@@ -51,7 +51,7 @@ const warna = ['#10131a', '#0b7a6e', '#1f62d6', '#6b4fd6', '#a86b00']
 
 <style scoped>
 p { margin: 0; }
-.mono { font-family: 'JetBrains Mono', monospace; }
+.mono { font-family: 'DM Mono', monospace; }
 .pita { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
 .ruas { display: flex; flex-direction: column; gap: 6px; transition: opacity .3s ease; }
 .ruas.redup { opacity: .35; }

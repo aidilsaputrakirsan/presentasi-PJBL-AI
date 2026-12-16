@@ -46,7 +46,7 @@ const kritis = computed(() => sisa.value <= total * 0.1)
 
 <style scoped>
 .hm { width: 100%; }
-.angka { all: unset; cursor: pointer; display: block; font: 700 54px/1 'JetBrains Mono', monospace; letter-spacing: -.02em; color: #1f62d6; margin: 4px 0 10px; font-variant-numeric: tabular-nums; }
+.angka { all: unset; cursor: pointer; display: block; font: 700 54px/1 'DM Mono', monospace; letter-spacing: -.02em; color: #1f62d6; margin: 4px 0 10px; font-variant-numeric: tabular-nums; }
 .besar .angka { font-size: 96px; }
 .batang { height: 8px; border-radius: 99px; background: #e1e4ea; overflow: hidden; }
 .batang span { display: block; height: 100%; background: #1f62d6; border-radius: 99px; transition: width .25s linear, background .3s; }
@@ -54,6 +54,6 @@ const kritis = computed(() => sisa.value <= total * 0.1)
 .habis .angka { animation: kedip 1s steps(2) infinite; }
 @keyframes kedip { 50% { opacity: .25; } }
 .aksi { display: flex; gap: 8px; margin-top: 10px; }
-.aksi button { all: unset; cursor: pointer; font: 13px 'JetBrains Mono', monospace; color: #4a5160; border: 1px solid #cbd0d9; border-radius: 99px; padding: 3px 12px; background: #fff; }
+.aksi button { all: unset; cursor: pointer; font: 13px 'DM Mono', monospace; color: #4a5160; border: 1px solid #cbd0d9; border-radius: 99px; padding: 3px 12px; background: #fff; }
 .aksi button:hover { color: #10131a; border-color: #10131a; }
 </style>
