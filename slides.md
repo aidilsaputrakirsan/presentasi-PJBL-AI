@@ -90,6 +90,27 @@ Ini pertanyaan yang kita bawa sepanjang hari. Sesi 1 (psikologi anak, 08.30) dib
 -->
 
 ---
+bagian: Kuis
+---
+
+# Kuis pra: <span class="biru">sebelum materi dimulai</span>
+
+<div class="flex items-center gap-12" style="margin-top:44px">
+<img src="/qr-kuis-pra.svg" alt="QR kuis pra" style="width:300px;height:300px">
+<div>
+<p class="label-kolom">pindai atau buka</p>
+<p class="mono" style="font-size:24px;margin:8px 0">wayground.com/join</p>
+<p class="mono redup" style="font-size:20px">kode <b style="color:#0b7a6e;font-size:44px">710334</b></p>
+<p class="redup" style="font-size:20px;margin-top:24px">15 soal · ±13 menit · jawab apa adanya, ini bukan ujian.</p>
+</div>
+</div>
+
+<!--
+Kuis pra dikerjakan sekarang (atau 09.15–09.30). Soal kuis pasca nanti sama, supaya kenaikannya terlihat.
+Practice link Wayground: peserta mengerjakan sendiri-sendiri, tidak perlu menunggu host.
+-->
+
+---
 bagian: Pembuka
 ---
 
@@ -788,6 +809,26 @@ bagian: Praktik · Kalau macet
 
 <!--
 Baris terakhir penting: guru adalah pemilik konsep. AI salah konsep → guru yang membetulkan. Ini peran yang tidak tergantikan.
+-->
+
+---
+bagian: Kuis pasca
+---
+
+# Kuis pasca: <span class="biru">apa yang bertambah hari ini?</span>
+
+<div class="flex items-center gap-12" style="margin-top:44px">
+<img src="/qr-kuis-pasca.svg" alt="QR kuis pasca" style="width:300px;height:300px">
+<div>
+<p class="label-kolom">pindai atau buka</p>
+<p class="mono" style="font-size:24px;margin:8px 0">wayground.com/join</p>
+<p class="mono redup" style="font-size:20px">kode <b style="color:#0b7a6e;font-size:44px">254494</b></p>
+<p class="redup" style="font-size:20px;margin-top:24px">15 soal yang sama dengan kuis pra · ±13 menit.</p>
+</div>
+</div>
+
+<!--
+Kuis pasca. Soal sama dengan kuis pra; setelah selesai, tunjukkan perbandingan rata-rata pra vs pasca kalau sempat.
 -->
 
 ---
